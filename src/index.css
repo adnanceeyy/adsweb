@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: "Montserrat", sans-serif;
+  }
+  
+  body {
+    font-family: "Montserrat", sans-serif;
+    @apply  tracking-wide; /* All caps + spacing for Finanxer */
+  }
+}
+
+
+.texts {
+  opacity: 0;
+  transform: translateX(-100%);
+  animation: slideInLeft 1.5s ease-out forwards;
+}
+
+@keyframes slideInLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.thebg{
+  background: #000000cb;
+  opacity: 0;
+  animation: slidebg 2s ease-out forwards;
+}
+
+@keyframes slidebg {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

@@ -1,0 +1,119 @@
+import React from "react";
+import { motion } from "framer-motion";
+import CoreProducts from "../components/coreProducts";
+import {
+  IconBolt,
+  IconDeviceMobile,
+  IconShield,
+  IconWorld,
+} from "@tabler/icons-react";
+import Footbar from "../components/footbar";
+
+export default function Products() {
+  return (
+    <div className="bg-white w-full h-auto pt-10 font-montserrat md:pt-20">
+      {/* Hero Section */}
+      <section
+        className="bg-gradient-to-br from-emerald-50 to-emerald-30 py-12 md:py-22 px-6"
+      >
+        <div className="max-w-4xl mx-auto text-center">
+          <h1 className="text-3xl md:text-6xl font-extrabold text-gray-900 mb-2 md:mb-6">
+            Complete Billing Suite
+          </h1>
+          <p className="text-sm md:text-2xl text-gray-600 max-w-3xl mx-auto">
+            Everything you need to manage your billing, payments, and customer
+            relationships in one powerful platform.
+          </p>
+        </div>
+      </section>
+
+      {/* Our Core Products Section */}
+      <div className="w-full h-auto py-10 md:py-20 px-5 md:px-75">
+        <motion.div
+          initial={{ opacity: 0, y: 60 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="text-center mb-10"
+        >
+          <h1 className="text-center text-3xl md:text-5xl font-bold text-gray-900 mb-1 md:mb-3">
+            Our Core Products
+          </h1>
+          <p className="text-center text-sm md:text-xl text-gray-600 max-w-3xl mx-auto">
+            Discover the essential tools to power your business growth. Each
+            product is designed for simplicity, automation, and insight.
+          </p>
+        </motion.div>
+
+        {/* CoreProducts component - keeps its own GSAP animations */}
+        <CoreProducts />
+      </div>
+
+      {/* Additional Features Section */}
+      <div className="px-8 md:px-75 w-full h-auto pb-10 md:pb-20">
+        <motion.div
+          initial={{ opacity: 0, y: 60 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="text-center"
+        >
+          <h1 className="text-center text-3xl md:text-5xl font-bold text-gray-900 mb-1 md:mb-3">
+            Additional Features
+          </h1>
+          <p className="text-center text-sm md:text-xl text-gray-600 max-w-3xl mb-10 mx-auto">
+            Everything you need to run your billing operations smoothly
+          </p>
+        </motion.div>
+
+        <div className="grid grid-cols-2 md:grid-cols-4 md:p-5 gap-2 md:gap-10">
+          {[
+            {
+              icon: <IconDeviceMobile stroke={1.3} className="w-15 text-[#56cb99] h-15 md:w-25 md:h-25" />,
+              title: "Mobile App",
+              desc: "Manage your billing on the go with our mobile applications",
+            },
+            {
+              icon: <IconWorld stroke={1.3} className="w-15 text-[#56cb99] h-15 md:w-25 md:h-25" />,
+              title: "MultiCurren",
+              desc: "Support for 100+ currencies and automatic exchange rates",
+            },
+            {
+              icon: <IconShield stroke={1.3} className="w-15 text-[#56cb99] h-15 md:w-25 md:h-25" />,
+              title: "Security",
+              desc: "Bank-grade security with SOC 2 compliance and encryption",
+            },
+            {
+              icon: <IconBolt stroke={1.3} className="w-15 text-[#56cb99] h-15 md:w-25 md:h-25" />,
+              title: "Integrations",
+              desc: "Connect with 500+ apps and tools you already use",
+            },
+          ].map((feature, index) => (
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 80 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{
+                duration: 0.7,
+                delay: index * 0.15,
+                ease: "easeOut",
+              }}
+              className="bg-[#d9ffee0e] border border-gray-200 h-40 md:h-65 rounded-xl md:rounded-3xl flex flex-col items-center justify-center p-2 md:p-10 gap-1 md:gap-2"
+            >
+              {feature.icon}
+              <h3 className="text-xl md:text-2xl font-semibold text-[#0e527f]">
+                {feature.title}
+              </h3>
+              <p className="text-xs md:text-base text-center line-clamp-2">
+                {feature.desc}
+              </p>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+
+      <Footbar />
+    </div>
+  );
+}
