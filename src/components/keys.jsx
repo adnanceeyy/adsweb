@@ -164,7 +164,7 @@ export default function Keys() {
           {/* Scrollable Container with Animated Cards */}
           <div
             ref={scrollContainerRef}
-            className="flex gap-4 md:gap-8 overflow-x-auto pb-8 pt-4 scroll-smooth snap-x snap-mandatory hide-scrollbar"
+            className="flex gap-4 md:gap-8 overflow-x-auto pb-8 pt-4 scroll-smooth snap-x snap-mandatory hide-scrollbar overflow-y-hidden"
             style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
           >
             <style jsx>{`

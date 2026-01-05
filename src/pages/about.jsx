@@ -143,10 +143,10 @@ export default function About() {
                 />
               </div>
               <div className="w-full h-10">
-                <h3 className="text-center text-sm md:text-lg font-medium md:font-semibold uppercase">
+                <h3 className="text-center text-xs md:text-lg font-medium md:font-semibold uppercase">
                   {member.name}
                 </h3>
-                <p className="text-center font-light text-[10px] md:text-sm leading-0.5">
+                <p className="text-center font-light text-[8px] md:text-sm leading-0.5">
                   {member.role}
                 </p>
               </div>

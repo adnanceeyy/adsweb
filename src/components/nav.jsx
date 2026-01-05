@@ -35,6 +35,7 @@ export default function Nav() {
 
   // Navigation items array for reuse
   const navItems = [
+    { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
     { name: 'Products', path: '/products' },
     { name: 'Pricing', path: '/pricing' },
@@ -115,7 +116,7 @@ export default function Nav() {
       {/* Mobile Menu */}
       {openNav && (
         <div 
-          className="md:hidden fixed inset-0 z-50 bg-black/50" 
+          className="nav md:hidden fixed inset-0 z-50 bg-black/50 " 
           onClick={() => setOpenNav(false)}
         >
           <div 
