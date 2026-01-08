@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import backgroundImage from "/assets/bg.png";
+import { Link } from "react-router-dom";
 
 export default function Home() {
   return (
@@ -46,8 +47,8 @@ export default function Home() {
             transition={{ duration: 0.9, delay: 0.6, ease: "easeOut" }}
           >
             {/* Primary Button - Request Demo */}
-            <a
-              href="demo"
+            <Link
+              to="demo"
               style={{ backgroundImage: "url('/assets/fbg.jpeg')" }}
               className="group relative inline-flex items-center justify-center overflow-hidden
               h-12 lg:px-4 rounded-xl font-semibold text-white text-base lg:text-base
@@ -59,11 +60,11 @@ export default function Home() {
 
               {/* Fast auto-shimmer every 1 second */}
               <div className="absolute inset-0 -translate-x-full bg-white/20 animate-shimmer-fast" />
-            </a>
+            </Link>
 
             {/* Secondary Button - Contact Sales */}
-            <a
-              href="contact"
+            <Link
+              to="contact"
               className="group inline-flex items-center justify-center 
                h-12 px-4 rounded-xl border border-[#5faf4b] hover:border-white bg-[#fffffff5] 
                font-semibold text-[#5faf4b] text-base lg:text-base transition-all duration-300 
@@ -71,7 +72,7 @@ export default function Home() {
                active:scale-95 w-full lg:w-auto flex-1 lg:flex-none p-3"
             >
               <span>Contact Sales</span>
-            </a>
+            </Link>
           </motion.div>
         </motion.div>
 

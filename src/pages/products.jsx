@@ -28,7 +28,7 @@ export default function Products() {
       </section>
 
       {/* Our Core Products Section */}
-      <div className="w-full h-auto py-10 lg:py-20 px-5 lg:px-5">
+      <div className="w-full h-auto py-10 lg:py-20 px-1 lg:px-5">
         <motion.div
           initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -61,7 +61,7 @@ export default function Products() {
           <h1 className="text-center text-3xl lg:text-5xl font-bold text-gray-900 mb-1 lg:mb-3">
             Additional Features
           </h1>
-          <p className="text-center text-sm lg:text-lg text-gray-600 max-w-3xl mb-10 mx-auto">
+          <p className="text-center px-2 text-xs lg:text-lg text-gray-600 max-w-3xl mb-10 mx-auto">
             Everything you need to run your billing operations smoothly
           </p>
         </motion.div>

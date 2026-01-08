@@ -23,154 +23,89 @@ export default function Pricingpage() {
       </section>
 
       {/* Pricing Cards */}
-      <section className="py-11 lg:py-13 px-8 bg-white">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-5 lg:gap-8">
-          {/* Free Plan */}
-          <motion.div
-            initial={{ opacity: 0, y: 80 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-50px" }}
-            transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
-            className="bg-white rounded-3xl shadow-lg border border-gray-200 p-5 lg:p-10 flex flex-col hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
-          >
-            <h2 className="text-4xl lg:text-5xl font-extrabold text-gray-900 lg:mb-2">
-              Free
-            </h2>
-            <p className="text-lg lg:text-xl text-gray-600 mb-6 lg:mb-10">
-              Free forever
-            </p>
+<section className="py-8 lg:py-10 px-6 bg-white">
+  <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-4 lg:gap-6">
+    {/* Free Plan */}
+    <motion.div
+      initial={{ opacity: 0, y: 60 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-40px" }}
+      transition={{ duration: 0.6, delay: 0.1 }}
+      className="bg-white rounded-2xl shadow-md border border-gray-200 p-6 flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+    >
+      <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-1">Free</h2>
+      <p className="text-base text-gray-600 mb-4">Free forever</p>
 
-            <ul className="space-y-3 lg:space-y-5 flex-1 mb-12">
-              <li className="flex items-center gap-4 text-base lg:text-lg text-gray-700">
-                <IconCheck
-                  size={18}
-                  className="text-emerald-500 flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                Basic invoicing
-              </li>
-              <li className="flex items-center gap-4 text-base lg:text-lg text-gray-700">
-                <IconCheck
-                  size={18}
-                  className="text-emerald-500 flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                Unlimited clients
-              </li>
-              <li className="flex items-center gap-4 text-base lg:text-lg text-gray-700">
-                <IconCheck
-                  size={18}
-                  className="text-emerald-500 flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                Expense tracking
-              </li>
-              <li className="flex items-center gap-4 text-base lg:text-lg text-gray-700">
-                <IconCheck
-                  size={18}
-                  className="text-emerald-500 flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                Email support
-              </li>
-            </ul>
+      <ul className="space-y-3 flex-1 mb-8">
+        {["Basic invoicing", "Unlimited clients", "Expense tracking", "Email support"].map((item) => (
+          <li key={item} className="flex items-center gap-3 text-sm lg:text-base text-gray-700">
+            <IconCheck size={16} className="text-emerald-500 flex-shrink-0" />
+            {item}
+          </li>
+        ))}
+      </ul>
 
-            <button className="w-full py-3 px-4 lg:py-4 lg:px-6 bg-white border-2 border-gray-300 text-gray-900 text-lg lg:text-xl font-semibold rounded-2xl hover:bg-gray-50 transition">
-              Get started
-            </button>
-          </motion.div>
+      <button className="w-full py-2.5 px-4 bg-white border-2 border-gray-300 text-gray-900 text-base font-semibold rounded-xl hover:bg-gray-50 transition">
+        Get started
+      </button>
+    </motion.div>
 
-          {/* Pro Plan - Most Popular */}
-          <motion.div
-            initial={{ opacity: 0, y: 80 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-50px" }}
-            transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
-            className="bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-3xl shadow-2xl border border-emerald-400 p-5 lg:p-10 flex flex-col relative hover:shadow-3xl hover:-translate-y-4 transition-all duration-300"
-          >
-            <div className="absolute -top-3 left-1/2 -translate-x-1/2">
-              <span className="bg-amber-400 text-amber-900 px-4 lg:px-6 py-1 lg:py-2 rounded-full text-xs lg:text-sm font-bold uppercase tracking-wider shadow-md">
-                Most Popular
-              </span>
-            </div>
+    {/* Pro Plan - Most Popular */}
+    <motion.div
+      initial={{ opacity: 0, y: 60 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-40px" }}
+      transition={{ duration: 0.6, delay: 0.2 }}
+      className="bg-gradient-to-br from-emerald-500 to-emerald-600 rounded-2xl shadow-xl border border-emerald-400 p-6 flex flex-col relative hover:shadow-2xl hover:-translate-y-2 transition-all duration-300"
+    >
+      <div className="absolute -top-2.5 left-1/2 -translate-x-1/2">
+        <span className="bg-amber-400 text-amber-900 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow">
+          Most Popular
+        </span>
+      </div>
 
-            <h2 className="text-4xl lg:text-5xl font-extrabold text-white lg:mb-2">$49</h2>
-            <p className="text-lg lg:text-xl text-emerald-100 pb-6 lg:mb-10">Per month</p>
+      <h2 className="text-3xl lg:text-4xl font-bold text-white mb-1">$49</h2>
+      <p className="text-base text-emerald-100 mb-4">Per month</p>
 
-            <ul className="space-y-3 lg:space-y-5 flex-1 mb-12 text-white">
-              <li className="flex items-center gap-4 text-base lg:text-lg">
-                <IconCheck
-                  size={18}
-                  className="text-white flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                Everything in Free, plus
-              </li>
-              <li className="flex items-center gap-4 text-base lg:text-lg">
-                <IconCheck
-                  size={18}
-                  className="text-white flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                Advanced reporting
-              </li>
-              <li className="flex items-center gap-4 text-base lg:text-lg">
-                <IconCheck
-                  size={18}
-                  className="text-white flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                Priority support
-              </li>
-              <li className="flex items-center gap-4 text-base lg:text-lg">
-                <IconCheck
-                  size={18}
-                  className="text-white flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                API access & integrations
-              </li>
-            </ul>
+      <ul className="space-y-3 flex-1 mb-8 text-white">
+        {["Everything in Free, plus", "Advanced reporting", "Priority support", "API access & integrations"].map((item) => (
+          <li key={item} className="flex items-center gap-3 text-sm lg:text-base">
+            <IconCheck size={16} className="text-white flex-shrink-0" />
+            {item}
+          </li>
+        ))}
+      </ul>
 
-            <button className="w-full py-3 px-4 lg:py-4 lg:px-6 bg-white text-emerald-600 text-lg lg:text-xl font-bold rounded-2xl hover:bg-emerald-50 transition shadow-lg">
-              Get started
-            </button>
-          </motion.div>
+      <button className="w-full py-2.5 px-4 bg-white text-emerald-600 text-base font-bold rounded-xl hover:bg-emerald-50 transition shadow">
+        Get started
+      </button>
+    </motion.div>
 
-          {/* Enterprise Plan */}
-          <motion.div
-            initial={{ opacity: 0, y: 80 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: "-50px" }}
-            transition={{ duration: 0.7, delay: 0.5, ease: "easeOut" }}
-            className="bg-white rounded-3xl shadow-lg border border-gray-200 p-5 lg:p-10 flex flex-col hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
-          >
-            <h2 className="text-4xl lg:text-5xl font-extrabold text-gray-900 mb-10">
-              Contact us
-            </h2>
+    {/* Enterprise Plan */}
+    <motion.div
+      initial={{ opacity: 0, y: 60 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, margin: "-40px" }}
+      transition={{ duration: 0.6, delay: 0.3 }}
+      className="bg-white rounded-2xl shadow-md border border-gray-200 p-6 flex flex-col hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
+    >
+      <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">Contact us</h2>
 
-            <ul className="space-y-3 lg:space-y-5 flex-1 mb-12">
-              <li className="flex items-center gap-4 text-base lg:text-lg text-gray-700">
-                <IconCheck
-                  size={18}
-                  className="text-emerald-500 flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                Custom solutions
-              </li>
-              <li className="flex items-center gap-4 text-base lg:text-lg text-gray-700">
-                <IconCheck
-                  size={18}
-                  className="text-emerald-500 flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                <p className="line-clamp-1">Dedicated account manager</p>
-              </li>
-              <li className="flex items-center gap-4 text-base lg:text-lg text-gray-700">
-                <IconCheck
-                  size={18}
-                  className="text-emerald-500 flex-shrink-0 lg:w-6 lg:h-6"
-                />
-                24/7 phone support
-              </li>
-            </ul>
-            <button className="w-full py-3 px-4 lg:py-4 lg:px-6 bg-white border-2 border-gray-300 text-gray-900 text-lg lg:text-xl font-semibold rounded-2xl hover:bg-gray-50 transition">
-              Contact sales
-            </button>
-          </motion.div>
-        </div>
-      </section>
+      <ul className="space-y-3 flex-1 mb-8">
+        {["Custom solutions", "Dedicated account manager", "24/7 phone support"].map((item) => (
+          <li key={item} className="flex items-center gap-3 text-sm lg:text-base text-gray-700">
+            <IconCheck size={16} className="text-emerald-500 flex-shrink-0" />
+            {item}
+          </li>
+        ))}
+      </ul>
 
+      <button className="w-full py-2.5 px-4 bg-white border-2 border-gray-300 text-gray-900 text-base font-semibold rounded-xl hover:bg-gray-50 transition">
+        Contact sales
+      </button>
+    </motion.div>
+  </div>
+</section>
       {/* FAQ Section */}
       <section className="py-11 lg:py-22 px-8 bg-white">
         <div className="max-w-5xl mx-auto">

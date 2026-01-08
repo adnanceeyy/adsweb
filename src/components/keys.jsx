@@ -119,7 +119,7 @@ export default function Keys() {
   ];
 
   return (
-    <section className="bg-white w-full py-10 lg:py-20 border-b border-gray-100 relative overflow-hidden">
+    <section className="bg-white w-full py-0 lg:py-20 border-b border-gray-100 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4">
         {/* Animated Heading */}
         <motion.div
@@ -132,7 +132,7 @@ export default function Keys() {
         <h2 className="text-3xl lg:text-5xl font-bold text-center mb-1 lg:mb-4 bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent leading-relaxed">
             Key <span className="text-[#0e527f]">Features</span>
           </h2>
-        <p className="text-center text-[#0b4266] text-sm lg:text-base leading-relaxed max-w-4xl mx-auto px-20 mb-16">
+        <p className="text-center text-[#0b4266] text-xs lg:text-base leading-relaxed max-w-4xl mx-auto px-8 mb-8 md:px-20 lg:mb-16">
             Comprehensive tools to streamline your billing operations
           </p>
         </motion.div>

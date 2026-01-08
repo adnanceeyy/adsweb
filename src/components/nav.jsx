@@ -51,14 +51,14 @@ export default function Nav() {
     >
       {navItems.map((item) => (
         <li key={item.name}>
-            <a
-            href={item.path}
+            <Link
+            to={item.path}
             className={`  hover:text-[#0e527f] transition-colors lg:text-sm ${
               isActive(item.path) ? `font-bold  ${isTransparent ? "text-[#64c1ff]" : "text-[#0b3c5d]"}` : ""
             } ${isTransparent && !isActive(item.path) ? "" : ""}`}
           >
             {item.name}
-          </a>
+          </Link>
         </li>
       ))}
     </ul>
@@ -76,7 +76,7 @@ export default function Nav() {
         <div className="flex items-center justify-between h-8 lg:h-10">
           {/* Logo */}
           <div className="flex-shrink-0">
-            <a href="/">
+            <Link to="/">
               <img
                 className="transition-all duration-300 h-5 lg:h-7 w-auto"
                 src={
@@ -86,7 +86,7 @@ export default function Nav() {
                 }
                 alt="Logo"
               />
-            </a>
+            </Link>
           </div>
 
           {/* Desktop Navigation */}
@@ -164,8 +164,8 @@ export default function Nav() {
                 <ul className="space-y-1">
                   {navItems.map((item) => (
                     <li key={item.name}>
-                      <a
-                        href={item.path}
+                      <Link
+                        to={item.path}
                         onClick={() => setOpenNav(false)}
                         className={`block py-4 px-4 text-6xl transition-all duration-200 rounded-lg
                           ${
@@ -175,7 +175,7 @@ export default function Nav() {
                           }`}
                       >
                         {item.name}
-                      </a>
+                      </Link>
                     </li>
                   ))}
                 </ul>
