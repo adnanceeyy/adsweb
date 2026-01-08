@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { X } from "lucide-react";
-import { useLocation } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import navbg from "/assets/fbg.jpeg";
 
 export default function Nav() {
@@ -45,16 +45,16 @@ export default function Nav() {
 
   const navLinks = (
     <ul
-      className={`flex flex-col lg:flex-row lg:items-center gap-10 text-sm font-medium transition-colors ${
+      className={`flex flex-col lg:flex-row lg:items-center gap-10 text-lg font-medium transition-colors ${
         isTransparent ? "text-white" : "text-gray-900"
       }`}
     >
       {navItems.map((item) => (
         <li key={item.name}>
-          <a
+            <a
             href={item.path}
-            className={`hover:text-[#5faf4b] transition-colors ${
-              isActive(item.path) ? "font-bold text-[#5faf4b]" : ""
+            className={`  hover:text-[#0e527f] transition-colors ${
+              isActive(item.path) ? `font-bold  ${isTransparent ? "text-[#64c1ff]" : "text-[#0b3c5d]"}` : ""
             } ${isTransparent && !isActive(item.path) ? "" : ""}`}
           >
             {item.name}
@@ -72,13 +72,13 @@ export default function Nav() {
           : "bg-white/90 backdrop-blur-md shadow-lg"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-26">
-        <div className="flex items-center justify-between h-8 lg:h-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between h-8 lg:h-16">
           {/* Logo */}
           <div className="flex-shrink-0">
             <a href="/">
               <img
-                className="transition-all duration-300 h-5 lg:h-6 w-auto"
+                className="transition-all duration-300 h-5 lg:h-8 w-auto"
                 src={
                   isTransparent
                     ? "/assets/logoandname.png"
@@ -182,15 +182,15 @@ export default function Nav() {
               </nav>
 
               <div className="px-2 pb-2 space-y-3">
-                <a
-                  href="/demo"
+                <Link
+                  to="/demo"
                   onClick={() => setOpenNav(false)}
                   className="block w-full py-3 px-3 text-center text-2xl font-bold text-[#0e527f] 
                              bg-[#ffffff] rounded-lg hover:bg-[#5faf4b] 
                              hover:text-white transition-all duration-200"
                 >
                   Request Demo
-                </a>
+                </Link>
               </div>
             </div>
           </div>
