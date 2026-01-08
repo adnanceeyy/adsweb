@@ -11,16 +11,16 @@ import Footbar from "../components/footbar";
 
 export default function Products() {
   return (
-    <div className="bg-white w-full h-auto pt-10 font-montserrat lg:pt-20">
+    <div className="bg-white w-full h-auto pt-8 font-montserrat lg:pt-10">
       {/* Hero Section */}
       <section
         className="bg-gradient-to-br from-emerald-50 to-emerald-30 py-12 lg:py-22 px-6"
       >
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-3xl lg:text-6xl font-extrabold text-gray-900 mb-2 lg:mb-6">
+          <h1 className="text-3xl lg:text-5xl font-extrabold text-gray-900 mb-2 lg:mb-6">
             Complete <span className="bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent">Billing</span> Suite
           </h1>
-          <p className="text-sm lg:text-2xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-sm lg:text-xl text-gray-600 max-w-3xl mx-auto">
             Everything you need to manage your billing, payments, and customer
             relationships in one powerful platform.
           </p>
@@ -28,7 +28,7 @@ export default function Products() {
       </section>
 
       {/* Our Core Products Section */}
-      <div className="w-full h-auto py-10 lg:py-20 px-5 lg:px-75">
+      <div className="w-full h-auto py-10 lg:py-20 px-5 lg:px-5">
         <motion.div
           initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -39,7 +39,7 @@ export default function Products() {
           <h1 className="text-center text-3xl lg:text-5xl font-bold text-gray-900 mb-1 lg:mb-3">
             Our Core Products
           </h1>
-          <p className="text-center text-sm lg:text-xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-center text-sm lg:text-lg text-gray-600 max-w-3xl mx-auto">
             Discover the essential tools to power your business growth. Each
             product is designed for simplicity, automation, and insight.
           </p>
@@ -50,7 +50,7 @@ export default function Products() {
       </div>
 
       {/* Additional Features Section */}
-      <div className="px-8 lg:px-75 w-full h-auto pb-10 lg:pb-20">
+      <div className="px-8 lg:px-40 w-full h-auto pb-10 lg:pb-20">
         <motion.div
           initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -61,16 +61,16 @@ export default function Products() {
           <h1 className="text-center text-3xl lg:text-5xl font-bold text-gray-900 mb-1 lg:mb-3">
             Additional Features
           </h1>
-          <p className="text-center text-sm lg:text-xl text-gray-600 max-w-3xl mb-10 mx-auto">
+          <p className="text-center text-sm lg:text-lg text-gray-600 max-w-3xl mb-10 mx-auto">
             Everything you need to run your billing operations smoothly
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 lg:p-5 gap-2 lg:gap-10">
+        <div className="grid grid-cols-2 lg:grid-cols-4 lg:p-3 gap-2 lg:gap-3">
           {[
             {
               icon: <IconDeviceMobile stroke={1.3} className="w-15 text-[#5faf4b] h-15 lg:w-25 lg:h-25" />,
-              title: "Mobile App",
+              title: "Mobile App", 
               desc: "Manage your billing on the go with our mobile applications",
             },
             {

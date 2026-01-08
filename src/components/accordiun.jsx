@@ -50,7 +50,7 @@ const items = [
               aria-expanded={openIndex === index}
               aria-controls={`accordion-panel-${index}`}
             >
-              <h3 className="text-sm lg:text-lg font-medium text-gray-900">
+              <h3 className="text-sm lg:text-base font-medium text-gray-900">
                 {item.title}
               </h3>
               <ChevronDown

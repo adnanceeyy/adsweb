@@ -6,16 +6,16 @@ import Footbar from "../components/footbar";
 
 export default function Pricingpage() {
   return (
-    <div className="bg-gray-50 min-h-screen font-montserrat pt-10 lg:pt-20">
+    <div className="bg-gray-50 min-h-screen font-montserrat pt-10 lg:pt-14">
       {/* Hero Section */}
       <section
         className="bg-gradient-to-br from-emerald-50 to-white py-12 lg:py-22 px-6"
       >
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-3xl lg:text-6xl font-extrabold text-gray-900 mb-1 lg:mb-6">
+          <h1 className="text-3xl lg:text-5xl font-extrabold text-gray-900 mb-1 lg:mb-6">
             Simple, <span className="bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent">transparent</span> pricing
           </h1>
-          <p className="text-xs lg:text-2xl text-gray-600 max-w-3xl px-4 mx-auto">
+          <p className="text-xs lg:text-xl text-gray-600 max-w-3xl px-4 mx-auto">
             No setup fees, no hidden costs. Choose the plan that fits your
             business needs.
           </p>

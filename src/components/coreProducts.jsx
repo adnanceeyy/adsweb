@@ -85,7 +85,7 @@ export default function CoreProducts() {
             <div className="absolute -bottom-5 -right-5 lg:w-158 lg:h-115 bg-[#5faf4b] rounded-tl-4xl opacity-70  overflow-hidden">
               <img
                 className="w-full h-full bg-cover"
-                src="https://imgs.search.brave.com/AaJWzEOHkmJdTLG_4zVwIGt9F4NZJGFoG_1OBBQ3Rxk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTQ1/NDUzMTgwNC9waG90/by9idXNpbmVzc21h/bi1oYW4kLWhvbGRp/bmctdGFibGV0LXRo/ZW4tbGFuZC10cmVl/cy1hbmQtdGFsbC1i/dWlsZGluZ3Mtb24t/aXQtc2VsbGluZy1y/ZWFsLWVzdGF0ZS53/ZWJwP2E9MSZiPTEm/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9Y1F5/bmpKcS1ma092NTIt/N29zMEhkWmE1bFRl/bFFzTGRJQWExYXNx/YXJGVT0"
+                src="https://imgs.search.brave.com/PsKyVSRvzFWlNJVOwro_WTlwuaDgIEd-9rO5HRmxTiY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aGVsY2ltLmNvbS9p/bWFnZXMvZ2V0LXF1/aWNrYm9vay1pbnZv/aWNlcy1wYWlkLXdp/dGgtbG93ZXItZmVl/cy5wbmc"
                 alt=""
               />
             </div>

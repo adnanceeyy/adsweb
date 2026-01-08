@@ -51,14 +51,14 @@ export default function Contactpage() {
   };
 
   return (
-    <div className="bg-white w-full h-auto pt-10 font-montserrat lg:pt-20">
+    <div className="bg-white w-full h-auto pt-10 font-montserrat lg:pt-12">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-emerald-50 to-emerald-30 py-12 lg:py-22 px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-3xl lg:text-6xl font-extrabold text-gray-900 mb-2 lg:mb-6">
+          <h1 className="text-3xl lg:text-5xl font-extrabold text-gray-900 mb-2 lg:mb-6">
             Contact <span className="bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent">Us</span>
           </h1>
-          <p className="text-sm lg:text-2xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-sm lg:text-xl text-gray-600 max-w-3xl mx-auto">
             Have questions about Finanxer? We're here to help. Get in touch with
             our team and we'll respond within 24 hours.
           </p>
@@ -66,7 +66,7 @@ export default function Contactpage() {
       </section>
 
       {/* Main Contact Section */}
-      <div className="min-h-screen px-6 py-12 lg:px-70">
+      <div className="min-h-screen px-6 py-12 lg:px-30">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
             {/* Left: Form */}

@@ -56,10 +56,18 @@ export default function Demopage() {
     messageText += `*Company:* ${formData.company || "Not provided"}%0A`;
     messageText += `*Phone:* ${formData.phone || "Not provided"}%0A`;
     messageText += `*Email:* ${formData.email}%0A`;
-    messageText += `*Company Size:* ${selectedSize.label === "Select size" ? "Not selected" : selectedSize.label}%0A`;
-    messageText += `*Preferred Demo Time:* ${selectedTime.label === "Select a time" ? "Not selected" : selectedTime.label}%0A`;
+    messageText += `*Company Size:* ${
+      selectedSize.label === "Select size" ? "Not selected" : selectedSize.label
+    }%0A`;
+    messageText += `*Preferred Demo Time:* ${
+      selectedTime.label === "Select a time"
+        ? "Not selected"
+        : selectedTime.label
+    }%0A`;
     messageText += `*Subject:* ${formData.subject || "No subject"}%0A%0A`;
-    messageText += `*Billing Needs / Message:*%0A${formData.message || "No message provided"}`;
+    messageText += `*Billing Needs / Message:*%0A${
+      formData.message || "No message provided"
+    }`;
 
     // WhatsApp number (without +91)
     const phoneNumber = "9074917732";
@@ -72,14 +80,17 @@ export default function Demopage() {
   };
 
   return (
-    <div className="bg-white w-full h-auto pt-10 font-montserrat lg:pt-20">
+    <div className="bg-white w-full h-auto pt-10 font-montserrat lg:pt-12">
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-emerald-50 to-emerald-30 py-12 lg:py-22 px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-3xl lg:text-6xl font-extrabold text-gray-900 mb-2 lg:mb-6">
-            Request a <span className="bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent">Demo</span>
+          <h1 className="text-3xl lg:text-5xl font-extrabold text-gray-900 mb-2 lg:mb-6">
+            Request a{" "}
+            <span className="bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent">
+              Demo
+            </span>
           </h1>
-          <p className="text-sm lg:text-2xl text-gray-600 max-w-4xl mx-auto">
+          <p className="text-sm lg:text-xl text-gray-600 max-w-4xl mx-auto">
             See Finanxer in action. Schedule a personalized demo with our team
             and discover how we can transform your billing process.
           </p>
@@ -96,7 +107,7 @@ export default function Demopage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.8, ease: "easeOut" }}
-              className="bg-white rounded-2xl lg:rounded-3xl shadow-lg border border-gray-200 p-4 lg:p-10 w-full lg:h-[89vh]"
+              className="bg-white rounded-2xl lg:rounded-3xl shadow-lg border border-gray-200 p-4 lg:p-10 w-full lg:h-[110vh]"
             >
               <h3 className="text-xl lg:text-3xl font-bold text-gray-900 lg:mb-2">
                 Schedule Your Demo
@@ -121,7 +132,7 @@ export default function Demopage() {
                       value={formData.firstName}
                       onChange={handleChange}
                       required
-                      className="px-2 py-2 text-sm lg:text-lg lg:px-4 lg:py-3 border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none transition"
+                      className="px-1 py-1 text-sm lg:text-lg lg:px-4 lg:py-3 border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none transition"
                     />
                   </div>
                   <div className="flex flex-col">
@@ -144,7 +155,10 @@ export default function Demopage() {
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 lg:gap-6">
                   <div className="flex flex-col">
                     <label className="text-xs lg:text-sm font-medium text-gray-700 mb-1 lg:mb-2">
-                      Company Name <span className="text-gray-500 font-normal">(optional)</span>
+                      Company Name{" "}
+                      <span className="text-gray-500 font-normal">
+                        (optional)
+                      </span>
                     </label>
                     <input
                       id="company"
@@ -158,7 +172,10 @@ export default function Demopage() {
                   </div>
                   <div className="flex flex-col">
                     <label className="text-xs lg:text-sm font-medium text-gray-700 mb-1 lg:mb-2">
-                      Phone Number <span className="text-gray-500 font-normal">(optional)</span>
+                      Phone Number{" "}
+                      <span className="text-gray-500 font-normal">
+                        (optional)
+                      </span>
                     </label>
                     <input
                       id="phone"
@@ -181,7 +198,9 @@ export default function Demopage() {
                     <Listbox value={selectedSize} onChange={setSelectedSize}>
                       <div className="relative">
                         <Listbox.Button className="relative w-full px-2 py-2 lg:px-4 lg:py-3 text-left bg-white border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none text-sm lg:text-lg transition">
-                          <span className="block truncate">{selectedSize.label}</span>
+                          <span className="block truncate">
+                            {selectedSize.label}
+                          </span>
                           <span className="absolute inset-y-0 right-0 flex items-center pr-4 pointer-events-none">
                             <ChevronDownIcon className="w-5 h-5 text-gray-400" />
                           </span>
@@ -202,7 +221,9 @@ export default function Demopage() {
                                 } ${size.value === "" ? "text-gray-400" : ""}`
                               }
                             >
-                              <span className="block truncate font-medium">{size.label}</span>
+                              <span className="block truncate font-medium">
+                                {size.label}
+                              </span>
                             </Listbox.Option>
                           ))}
                         </Listbox.Options>
@@ -217,7 +238,9 @@ export default function Demopage() {
                     <Listbox value={selectedTime} onChange={setSelectedTime}>
                       <div className="relative">
                         <Listbox.Button className="relative w-full px-2 py-2 lg:px-4 lg:py-3 text-left bg-white border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none text-sm lg:text-lg transition">
-                          <span className="block truncate">{selectedTime.label}</span>
+                          <span className="block truncate">
+                            {selectedTime.label}
+                          </span>
                           <span className="absolute inset-y-0 right-0 flex items-center pr-4 pointer-events-none">
                             <ChevronDownIcon className="w-5 h-5 text-gray-400" />
                           </span>
@@ -238,7 +261,9 @@ export default function Demopage() {
                                 } ${time.value === "" ? "text-gray-400" : ""}`
                               }
                             >
-                              <span className="block truncate font-medium">{time.label}</span>
+                              <span className="block truncate font-medium">
+                                {time.label}
+                              </span>
                             </Listbox.Option>
                           ))}
                         </Listbox.Options>
@@ -306,7 +331,7 @@ export default function Demopage() {
             </motion.div>
 
             {/* Right: What to Expect */}
-            <div className="p-2 py-6 lg:p-6 h-auto w-full lg:h-[89vh]">
+            <div className="p-2 py-6 lg:p-6 h-auto w-full lg:h-[110vh]">
               <motion.h3
                 initial={{ opacity: 0, y: 60 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -344,15 +369,15 @@ export default function Demopage() {
                     delay: index * 0.2,
                     ease: "easeOut",
                   }}
-                  className="mb-8 lg:mb-10"
+                  className="mb-8 lg:mb-13"
                 >
-                  <div className="flex items-center gap-2 mb-2">
+                  <div className="flex items-center gap-2 mb-2 opacity-90">
                     {item.icon}
-                    <p className="text-base lg:text-xl font-semibold text-gray-800">
+                    <p className="text-base lg:text-xl font-semibold text-gray-900 opacity-95">
                       {item.title}
                     </p>
                   </div>
-                  <p className="font-medium text-sm lg:text-base">
+                  <p className="font-medium text-sm lg:text-base opacity-60">
                     {item.desc}
                   </p>
                 </motion.div>
@@ -365,8 +390,10 @@ export default function Demopage() {
                 transition={{ duration: 0.7, delay: 0.6, ease: "easeOut" }}
                 className="p-3 lg:p-4 border border-gray-300 rounded-2xl bg-white"
               >
-                <h3 className="text-base lg:text-lg font-semibold mb-1 lg:mb-3">Demo Highlights</h3>
-                <ul className="text-sm lg:text-base space-y-1">
+                <h3 className="text-base lg:text-lg font-semibold mb-1 lg:mb-3 opacity-90">
+                  Demo Highlights
+                </h3>
+                <ul className="text-sm lg:text-base space-y-1 opacity-60">
                   <li>• Invoice creation and customization</li>
                   <li>• Payment processing and tracking</li>
                   <li>• Subscription management</li>

@@ -53,7 +53,7 @@ export default function Nav() {
         <li key={item.name}>
             <a
             href={item.path}
-            className={`  hover:text-[#0e527f] transition-colors ${
+            className={`  hover:text-[#0e527f] transition-colors lg:text-sm ${
               isActive(item.path) ? `font-bold  ${isTransparent ? "text-[#64c1ff]" : "text-[#0b3c5d]"}` : ""
             } ${isTransparent && !isActive(item.path) ? "" : ""}`}
           >
@@ -72,13 +72,13 @@ export default function Nav() {
           : "bg-white/90 backdrop-blur-md shadow-lg"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-8 lg:h-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-32">
+        <div className="flex items-center justify-between h-8 lg:h-10">
           {/* Logo */}
           <div className="flex-shrink-0">
             <a href="/">
               <img
-                className="transition-all duration-300 h-5 lg:h-8 w-auto"
+                className="transition-all duration-300 h-5 lg:h-7 w-auto"
                 src={
                   isTransparent
                     ? "/assets/logoandname.png"

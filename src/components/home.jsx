@@ -13,7 +13,7 @@ export default function Home() {
 
         {/* Animated Hero Content */}
         <motion.div
-          className="relative z-10 max-w-5xl w-full pt-30 lg:pt-30"
+          className="relative z-10 max-w-5xl w-full pt-28 lg:pt-30"
           initial={{ opacity: 0, y: 100 }} // Start 100px below and invisible
           animate={{ opacity: 1, y: 0 }} // Move to default position and fade in
           transition={{ duration: 1, ease: "easeOut" }}
@@ -40,7 +40,7 @@ export default function Home() {
           </motion.p>
 
           <motion.div
-            className="flex flex-col lg:flex-row items-center gap-3 lg:gap-6 justify-center mx-8 lg:mx-0"
+            className="flex flex-col lg:flex-row items-center gap-3 lg:gap-6 justify-center px-10 mx-8 lg:mx-0"
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.6, ease: "easeOut" }}
@@ -78,7 +78,7 @@ export default function Home() {
         {/* Animated Iframe (Website Preview) */}
         <motion.iframe
           src="https://finanxerai.com/"
-          className="w-85 lg:w-220 h-60 lg:h-130 absolute z-10 bottom-0 left-1/2 transform -translate-x-1/2 rounded-t-2xl"
+          className="w-85 lg:w-220 h-70 lg:h-130 absolute z-10 bottom-0 left-1/2 transform -translate-x-1/2 rounded-t-2xl"
           frameBorder="0"
           initial={{ opacity: 0, y: 100 }}
           animate={{ opacity: 1, y: 0 }}
