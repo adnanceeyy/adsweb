@@ -129,10 +129,10 @@ export default function Keys() {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-center"
         >
-          <h2 className="text-3xl lg:text-5xl font-bold mb-1 lg:mb-4 leading-relaxed bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent">
+        <h2 className="text-3xl lg:text-5xl font-bold text-center mb-1 lg:mb-4 bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent leading-relaxed">
             Key <span className="text-[#0e527f]">Features</span>
           </h2>
-          <p className="text-center text-sm lg:text-xl text-[#09324d] mb-4 mx-10 lg:mx-0 lg:mb-12">
+        <p className="text-center text-[#0b4266] text-sm lg:text-base leading-relaxed max-w-4xl mx-auto px-20 mb-16">
             Comprehensive tools to streamline your billing operations
           </p>
         </motion.div>
@@ -142,7 +142,7 @@ export default function Keys() {
           {/* Left Button */}
           <button
             onClick={scrollLeft}
-            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 lg:w-12 lg:h-12 bg-white rounded-full shadow-lg border border-gray-300 flex items-center justify-center hover:bg-gray-50 transition-all opacity-80 hover:opacity-100 lg:-left-6 lg:-left-12"
+            className="absolute left-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 lg:w-10 lg:h-10 bg-white rounded-full shadow-lg border border-gray-300 flex items-center justify-center hover:bg-gray-50 transition-all opacity-80 hover:opacity-100 lg:-left-6 lg:-left-12"
             aria-label="Scroll left"
           >
             <svg className="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -153,7 +153,7 @@ export default function Keys() {
           {/* Right Button */}
           <button
             onClick={scrollRight}
-            className="absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 lg:w-12 lg:h-12 bg-white rounded-full shadow-lg border border-gray-300 flex items-center justify-center hover:bg-gray-50 transition-all opacity-80 hover:opacity-100 lg:-right-6 lg:-right-12"
+            className="absolute right-0 top-1/2 -translate-y-1/2 z-10 w-10 h-10 lg:w-10 lg:h-10 bg-white rounded-full shadow-lg border border-gray-300 flex items-center justify-center hover:bg-gray-50 transition-all opacity-80 hover:opacity-100 lg:-right-6 lg:-right-12"
             aria-label="Scroll right"
           >
             <svg className="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -184,7 +184,7 @@ export default function Keys() {
                   delay: index * 0.1, // Staggered entrance
                   ease: "easeOut",
                 }}
-                className="flex-none w-56 lg:w-72 h-80 lg:h-120 bg-white rounded-3xl border border-gray-300 transition-all duration-300 snap-center flex flex-col"
+                className="flex-none w-56 lg:w-62 h-80 lg:h-90 bg-white rounded-3xl border border-gray-300 transition-all duration-300 snap-center flex flex-col"
               >
                 {/* Image */}
                 <div className="relative w-full h-[58%] rounded-t-3xl overflow-hidden">
@@ -197,19 +197,19 @@ export default function Keys() {
                 </div>
 
                 {/* Content */}
-                <div className="h-[42%] bg-white rounded-b-3xl p-1 lg:p-6 flex flex-col justify-between px-3">
+                <div className="h-[42%] bg-white rounded-b-3xl p-1 lg:p-3 lg:pt-1 flex flex-col justify-between px-3">
                   <div>
-                    <h3 className="text-base lg:text-xl font-bold text-gray-800 line-clamp-1 mb-1 lg:mb-3">
+                    <h3 className="text-base lg:text-lg font-bold text-gray-800 line-clamp-1 mb-1 lg:mb-1">
                       {feature.title}
                     </h3>
-                    <p className="text-xs lg:text-sm text-gray-700 line-clamp-4">
+                    <p className="text-xs lg:text-xs text-gray-700 line-clamp-4">
                       {feature.description}
                     </p>
                   </div>
 
                   <h3
                     onClick={() => openModal(feature)}
-                    className="cursor-pointer text-[#5faf4b] hover:text-[#4ab647] text-sm lg:text-lg font-semibold mt-1 lg:mt-4 inline-flex items-center gap-1 transition-colors"
+                    className="cursor-pointer text-[#5faf4b] hover:text-[#4ab647] text-sm lg:text-sm font-semibold mt-1 lg:mt-1 inline-flex items-center gap-1 transition-colors"
                   >
                     Learn more <span className="text-lg">→</span>
                   </h3>

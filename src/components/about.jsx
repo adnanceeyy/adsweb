@@ -13,32 +13,32 @@ const datas = [
   {
     title: "POS Facility",
     desc: "Integrated Point of Sale",
-    icon: <IconCreditCard size={50} stroke={1} className="text-white" />,
+    icon: <IconCreditCard size={45} stroke={1} className="text-white" />,
   },
   {
     title: "Multi-Device",
     desc: "APK & Desktop",
-    icon: <IconCloud size={50} stroke={1} className="text-white" />,
+    icon: <IconCloud size={45} stroke={1} className="text-white" />,
   },
   {
     title: "Multi Language",
     desc: "Supports Multiple Languages",
-    icon: <IconWorld size={50} stroke={1} className="text-white" />,
+    icon: <IconWorld size={45} stroke={1} className="text-white" />,
   },
   {
     title: "Multi User Access",
     desc: "Access by Multiple Users",
-    icon: <IconUsers size={50} stroke={1} className="text-white" />,
+    icon: <IconUsers size={45} stroke={1} className="text-white" />,
   },
   {
     title: "iOS App",
     desc: "Mobile Application",
-    icon: <IconDeviceMobile size={50} stroke={1} className="text-white" />,
+    icon: <IconDeviceMobile size={45} stroke={1} className="text-white" />,
   },
   {
     title: "Android",
     desc: "Mobile Application",
-    icon: <IconDeviceMobileFilled size={50} stroke={1} className="text-white" />,
+    icon: <IconDeviceMobileFilled size={45} stroke={1} className="text-white" />,
   },
 ];
 
@@ -53,10 +53,10 @@ export default function About() {
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
-        <h2 className="text-3xl lg:text-5xl font-bold text-center mb-1 lg:mb-8 bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent">
+        <h2 className="text-3xl lg:text-5xl font-bold text-center mb-1 lg:mb-4 bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent">
           <span className="text-[#0e527f]">About</span> Finaxer.ai
         </h2>
-        <p className="text-center text-[#0b4266] text-sm lg:text-lg leading-relaxed max-w-4xl mx-auto px-4">
+        <p className="text-center text-[#0b4266] text-sm lg:text-base leading-relaxed max-w-4xl mx-auto px-20">
           Finaxer is designed to transform complex accounting into a simple,
           manageable process. Get accurate financial data, effortlessly handle
           GST, and gain a clear picture of your cash flow — all in one place.
@@ -68,7 +68,7 @@ export default function About() {
         {datas.map((data, index) => (
           <motion.div
             key={index}
-            className="w-78 p-4 py-4 rounded-lg lg:w-88 bg-white border border-[#7fd46a] transition duration-300 flex gap-4 mx-auto mb-6 lg:mb-0 items-center"
+            className="w-72 p-4 py-4 rounded-lg lg:w-76 bg-white border border-[#7fd46a] transition duration-300 flex gap-4 mx-auto mb-6 lg:mb-0 items-center"
             initial={{ opacity: 0, y: 80 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}
@@ -78,12 +78,12 @@ export default function About() {
               ease: "easeOut",
             }}
           >
-            <i className="bg-[#7fd46a] p-3 rounded-full text-white">
+            <i className="bg-[#7fd46a] p-2 rounded-full text-white">
               {data.icon}
             </i>
 
             <div className="flex flex-col items-center justify-center">
-              <p className="text-xl lg:text-2xl text-center font-bold line-clamp-1 text-[#0e527f] whitespace-nowrap">
+              <p className="text-xl lg:text-xl text-center font-bold line-clamp-1 text-[#0e527f] whitespace-nowrap">
                 {data.title}
               </p>
               <p className="text-sm text-center lg:text-sm text-[#0e527f] line-clamp-1">

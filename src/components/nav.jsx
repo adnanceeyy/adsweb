@@ -45,7 +45,7 @@ export default function Nav() {
 
   const navLinks = (
     <ul
-      className={`flex flex-col lg:flex-row lg:items-center gap-10 text-lg font-medium transition-colors ${
+      className={`flex flex-col lg:flex-row lg:items-center gap-10 text-sm font-medium transition-colors ${
         isTransparent ? "text-white" : "text-gray-900"
       }`}
     >
@@ -72,13 +72,13 @@ export default function Nav() {
           : "bg-white/90 backdrop-blur-md shadow-lg"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-8 lg:h-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-26">
+        <div className="flex items-center justify-between h-8 lg:h-10">
           {/* Logo */}
           <div className="flex-shrink-0">
             <a href="/">
               <img
-                className="transition-all duration-300 h-5 lg:h-8 w-auto"
+                className="transition-all duration-300 h-5 lg:h-6 w-auto"
                 src={
                   isTransparent
                     ? "/assets/logoandname.png"

@@ -4,22 +4,22 @@ import backgroundImage from "/assets/bg.png";
 
 export default function Home() {
   return (
-    <div className="w-full min-h-[100vh] overflow-x-hidden">
+    <div className="w-full min-h-[103vh] lg:min-h-[110vh] overflow-x-hidden">
       <div
-        className="relative h-[85vh] lg:h-[105vh] w-full bg-cover bg-center bg-no-repeat flex flex-col items-center text-center px-6 sm:px-12"
+        className="relative h-[95vh] lg:h-[120vh] w-full bg-cover bg-center bg-no-repeat flex flex-col items-center text-center px-6 sm:px-12"
         style={{ backgroundImage: `url(${backgroundImage})` }}
       >
-        <div className="absolute inset-0 bg-black/20" /> {/* Light overlay for readability */}
+        <div className="absolute" />
 
-        {/* Animated Hero Content - Reduced sizes */}
+        {/* Animated Hero Content */}
         <motion.div
-          className="relative z-10 max-w-5xl w-full pt-24 lg:pt-32"
-          initial={{ opacity: 0, y: 100 }}
-          animate={{ opacity: 1, y: 0 }}
+          className="relative z-10 max-w-5xl w-full pt-30 lg:pt-30"
+          initial={{ opacity: 0, y: 100 }} // Start 100px below and invisible
+          animate={{ opacity: 1, y: 0 }} // Move to default position and fade in
           transition={{ duration: 1, ease: "easeOut" }}
         >
           <motion.h1
-            className="text-[#ffffffe4] text-4xl sm:text-5xl lg:text-6xl font-medium lg:font-semibold drop-shadow-2xl mb-4 lg:mb-6"
+            className="text-[#ffffffe4] text-4xl lg:text-5xl font-medium lg:font-semibold drop-shadow-2xl mb-5 lg:mb-5"
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
@@ -28,65 +28,67 @@ export default function Home() {
           </motion.h1>
 
           <motion.p
-            className="text-[#ffffffe4] text-sm sm:text-base lg:text-lg mx-auto mb-6 lg:mb-10 opacity-95 leading-6 font-extralight max-w-3xl"
+            className="text-[#ffffffe4] text-sm lg:text-lg mx-auto mb-8 lg:mb-10 opacity-95 leading-6 font-extralight"
             initial={{ opacity: 0, y: 40 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
           >
-            AI integrated platform automates billing, GST, reminders, and reports
+            AI integrated platform automates billing, GST, reminders, and
+            reports
             <br className="hidden sm:inline" />
-            {" "}so you can focus on growing your business, not managing books
+            so you can focus on growing your business, not managing books
           </motion.p>
 
           <motion.div
-            className="flex flex-col lg:flex-row items-center gap-3 lg:gap-5 justify-center"
+            className="flex flex-col lg:flex-row items-center gap-3 lg:gap-6 justify-center mx-8 lg:mx-0"
             initial={{ opacity: 0, y: 50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, delay: 0.6, ease: "easeOut" }}
           >
-            {/* Primary Button - Smaller */}
+            {/* Primary Button - Request Demo */}
             <a
               href="demo"
               style={{ backgroundImage: "url('/assets/fbg.jpeg')" }}
               className="group relative inline-flex items-center justify-center overflow-hidden
-              h-8 lg:h-12 px-4 lg:px-6 rounded-xl font-semibold text-white text-base lg:text-lg
+              h-12 lg:px-4 rounded-xl font-semibold text-white text-base lg:text-base
               shadow-lg transition-all duration-300 bg-cover bg-center
-              hover:shadow-xl active:scale-95 w-full lg:w-auto border border-[#ffffffb9]"
+              hover:shadow-xl active:scale-95 w-full lg:w-auto flex-1 lg:flex-none 
+              border border-[#ffffffb9] p-3"
             >
               <span className="relative z-10">Request Demo</span>
-              <div className="absolute inset-0 -translate-x-full bg-white/20 animate-[shimmer_1s_infinite]" />
+
+              {/* Fast auto-shimmer every 1 second */}
+              <div className="absolute inset-0 -translate-x-full bg-white/20 animate-shimmer-fast" />
             </a>
 
-            {/* Secondary Button - Smaller */}
+            {/* Secondary Button - Contact Sales */}
             <a
               href="contact"
-              className="inline-flex items-center justify-center 
-                 h-8 lg:h-12 px-4 lg:px-6 rounded-xl border border-[#5faf4b] hover:border-white bg-[#fffffff5] 
-               font-semibold text-[#5faf4b] text-base lg:text-lg transition-all duration-300 
+              className="group inline-flex items-center justify-center 
+               h-12 px-4 rounded-xl border border-[#5faf4b] hover:border-white bg-[#fffffff5] 
+               font-semibold text-[#5faf4b] text-base lg:text-base transition-all duration-300 
                hover:bg-[#70ca59] hover:text-white hover:shadow-lg 
-               active:scale-95 w-full lg:w-auto"
+               active:scale-95 w-full lg:w-auto flex-1 lg:flex-none p-3"
             >
               <span>Contact Sales</span>
             </a>
           </motion.div>
         </motion.div>
 
-        {/* Animated Iframe - Made smaller & better positioned */}
+        {/* Animated Iframe (Website Preview) */}
         <motion.iframe
           src="https://finanxerai.com/"
-          className="w-[90%] max-w-5xl lg:max-w-6xl h-48 sm:h-56 md:h-64 lg:h-80 absolute z-10 bottom-4 lg:bottom-8 left-1/2 transform -translate-x-1/2 rounded-2xl shadow-2xl border-4 border-white/30"
+          className="w-85 lg:w-220 h-60 lg:h-130 absolute z-10 bottom-0 left-1/2 transform -translate-x-1/2 rounded-t-2xl"
           frameBorder="0"
           initial={{ opacity: 0, y: 100 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.8, ease: "easeOut" }}
-          title="Finanxer Preview"
         />
 
-        {/* Bottom white blur fade */}
-        <div className="absolute -bottom-12 w-full bg-white h-24 blur-xl z-10"></div>
+        <div className="absolute -bottom-10 w-[8000px] bg-white h-20 z-10 blur-lg"></div>
       </div>
 
-      <div className="bg-white w-full h-[8vh] lg:h-[15vh] relative z-20"></div>
+      <div className="bg-white w-full h-[3vh] lg:h-[5vh] relative z-20 p-5 lg:p-10 text-[#00000087] text-[9px] lg:text-sm"></div>
     </div>
   );
 }
