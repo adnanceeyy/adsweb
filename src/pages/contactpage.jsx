@@ -1,7 +1,7 @@
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 import Footbar from "../components/footbar";
-import footerImage from "../assets/fbg.jpeg";
+import footerImage from "/assets/fbg.jpeg";
 import {
   IconClock,
   IconMail,
@@ -10,17 +10,55 @@ import {
 } from "@tabler/icons-react";
 
 export default function Contactpage() {
+  const [formData, setFormData] = useState({
+    firstName: "",
+    lastName: "",
+    company: "",
+    phone: "",
+    email: "",
+    subject: "",
+    message: "",
+  });
+
+  const handleChange = (e) => {
+    setFormData({
+      ...formData,
+      [e.target.id]: e.target.value,
+    });
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    // Construct the message
+    let messageText = `*New Contact Form Submission*%0A%0A`;
+    messageText += `*First Name:* ${formData.firstName || "-"}%0A`;
+    messageText += `*Last Name:* ${formData.lastName || "-"}%0A`;
+    messageText += `*Company:* ${formData.company || "Not provided"}%0A`;
+    messageText += `*Phone:* ${formData.phone || "Not provided"}%0A`;
+    messageText += `*Email:* ${formData.email}%0A`;
+    messageText += `*Subject:* ${formData.subject || "No subject"}%0A%0A`;
+    messageText += `*Message:*%0A${formData.message || "No message"}`;
+
+    // WhatsApp number (India format without +)
+    const phoneNumber = "9074917732";
+
+    // WhatsApp URL
+    const whatsappUrl = `https://wa.me/${phoneNumber}?text=${messageText}`;
+
+    // Open WhatsApp in a new tab/window
+    window.open(whatsappUrl, "_blank");
+  };
+
   return (
-    <div className="bg-white w-full h-auto pt-10 font-montserrat md:pt-20">
+    <div className="bg-white w-full h-auto pt-10 font-montserrat lg:pt-20">
       {/* Hero Section */}
-      <section
-        className="bg-gradient-to-br from-emerald-50 to-emerald-30 py-12 md:py-22 px-6"
-      >
+      <section className="bg-gradient-to-br from-emerald-50 to-emerald-30 py-12 lg:py-22 px-6">
         <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-3xl md:text-6xl font-extrabold text-gray-900 mb-2 md:mb-6">
-            Contact Us
+          <h1 className="text-3xl lg:text-6xl font-extrabold text-gray-900 mb-2 lg:mb-6">
+            Contact <span className="bg-gradient-to-r from-emerald-500 to-emerald-600 bg-clip-text text-transparent">Us</span>
           </h1>
-          <p className="text-sm md:text-2xl text-gray-600 max-w-3xl mx-auto">
+          <p className="text-sm lg:text-2xl text-gray-600 max-w-3xl mx-auto">
             Have questions about Finanxer? We're here to help. Get in touch with
             our team and we'll respond within 24 hours.
           </p>
@@ -28,7 +66,7 @@ export default function Contactpage() {
       </section>
 
       {/* Main Contact Section */}
-      <div className="min-h-screen px-6 py-12 md:px-70">
+      <div className="min-h-screen px-6 py-12 lg:px-70">
         <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 items-center">
             {/* Left: Form */}
@@ -37,9 +75,9 @@ export default function Contactpage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.8, ease: "easeOut" }}
-              className="bg-white rounded-3xl shadow-lg border border-gray-200 p-8 md:p-10"
+              className="bg-white rounded-3xl shadow-lg border border-gray-200 p-8 lg:p-10"
             >
-              <h3 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+              <h3 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
                 Send us a message
               </h3>
               <p className="text-gray-600 mb-8">
@@ -47,9 +85,9 @@ export default function Contactpage() {
                 possible.
               </p>
 
-              <form className="space-y-6">
+              <form className="space-y-6" onSubmit={handleSubmit}>
                 {/* Name Fields */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                   <div className="flex flex-col">
                     <label
                       htmlFor="firstName"
@@ -61,7 +99,10 @@ export default function Contactpage() {
                       id="firstName"
                       type="text"
                       placeholder="John"
+                      value={formData.firstName}
+                      onChange={handleChange}
                       className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                      required
                     />
                   </div>
                   <div className="flex flex-col">
@@ -75,13 +116,15 @@ export default function Contactpage() {
                       id="lastName"
                       type="text"
                       placeholder="Doe"
+                      value={formData.lastName}
+                      onChange={handleChange}
                       className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
                     />
                   </div>
                 </div>
 
                 {/* Company & Phone */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
                   <div className="flex flex-col">
                     <label
                       htmlFor="company"
@@ -94,6 +137,8 @@ export default function Contactpage() {
                       id="company"
                       type="text"
                       placeholder="Acme Corp"
+                      value={formData.company}
+                      onChange={handleChange}
                       className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
                     />
                   </div>
@@ -109,6 +154,8 @@ export default function Contactpage() {
                       id="phone"
                       type="tel"
                       placeholder="+1 (555) 123-4567"
+                      value={formData.phone}
+                      onChange={handleChange}
                       className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
                     />
                   </div>
@@ -125,9 +172,11 @@ export default function Contactpage() {
                   <input
                     id="email"
                     type="email"
-                    required
                     placeholder="john@example.com"
+                    value={formData.email}
+                    onChange={handleChange}
                     className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                    required
                   />
                 </div>
 
@@ -143,6 +192,8 @@ export default function Contactpage() {
                     id="subject"
                     type="text"
                     placeholder="What's this about?"
+                    value={formData.subject}
+                    onChange={handleChange}
                     className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
                   />
                 </div>
@@ -158,9 +209,11 @@ export default function Contactpage() {
                   <textarea
                     id="message"
                     rows={5}
-                    required
                     placeholder="Tell us how we can help you..."
+                    value={formData.message}
+                    onChange={handleChange}
                     className="px-4 py-3 border border-gray-300 rounded-2xl resize-none focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                    required
                   />
                 </div>
 
@@ -176,13 +229,13 @@ export default function Contactpage() {
             </motion.div>
 
             {/* Right: Contact Info Cards */}
-            <div className="py-8 px-2 md:p-10 h-full min-h-[600px] relative overflow-hidden">
+            <div className="py-8 px-2 lg:p-10 h-full min-h-[600px] relative overflow-hidden">
               <motion.h3
                 initial={{ opacity: 0, y: 60 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, ease: "easeOut" }}
-                className="text-3xl md:text-4xl font-bold text-gray-900 md:mb-4 mb-1 text-center md:text-left"
+                className="text-3xl lg:text-4xl font-bold text-gray-900 lg:mb-4 mb-1 text-center lg:text-left"
               >
                 Get in Touch
               </motion.h3>
@@ -191,7 +244,7 @@ export default function Contactpage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-                className="text-gray-600 mb-8 text-center md:text-left text-sm md:text-lg"
+                className="text-gray-600 mb-8 text-center lg:text-left text-sm lg:text-lg"
               >
                 We're here to help you succeed. Reach out to us through any of
                 the following channels.

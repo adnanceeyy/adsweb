@@ -14,30 +14,27 @@
     @apply  tracking-wide; /* All caps + spacing for Finanxer */
   }
 }
-
-
-.texts {
-  opacity: 0;
-  transform: translateX(-100%);
-  animation: slideInLeft 1.5s ease-out forwards;
-}
-
-@keyframes slideInLeft {
+@keyframes slidebg {
   to {
     opacity: 1;
     transform: translateX(0);
   }
 }
 
-.thebg{
-  background: #000000cb;
-  opacity: 0;
-  animation: slidebg 2s ease-out forwards;
-}
+@layer utilities {
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+    60% {
+      transform: translateX(200%);
+    }
+    100% {
+      transform: translateX(200%);
+    }
+  }
 
-@keyframes slidebg {
-  to {
-    opacity: 1;
-    transform: translateX(0);
+  .animate-shimmer-fast {
+    animation: shimmer 3s ease-in-out infinite;
   }
 }

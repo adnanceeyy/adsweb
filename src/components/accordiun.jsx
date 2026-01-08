@@ -37,20 +37,20 @@ const items = [
   ];
 
   return (
-    <div className="w-full max-w-4xl mx-auto py-6 px-1 md:py-8 md:px-4">
+    <div className="w-full max-w-4xl mx-auto py-6 px-1 lg:py-8 lg:px-4">
       <div className="flex flex-col gap-3">
         {items.map((item, index) => (
           <div
             key={index}
-            className="bg-white rounded-lg md:rounded-2xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+            className="bg-white rounded-lg lg:rounded-2xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
           >
             <button
               onClick={() => toggleItem(index)}
-              className="w-full px-3 py-2 md:px-6 md:py-5 flex justify-between items-center text-left hover:bg-gray-50 transition-colors"
+              className="w-full px-3 py-2 lg:px-6 lg:py-5 flex justify-between items-center text-left hover:bg-gray-50 transition-colors"
               aria-expanded={openIndex === index}
               aria-controls={`accordion-panel-${index}`}
             >
-              <h3 className="text-sm md:text-lg font-medium text-gray-900">
+              <h3 className="text-sm lg:text-lg font-medium text-gray-900">
                 {item.title}
               </h3>
               <ChevronDown
@@ -66,8 +66,8 @@ const items = [
                 openIndex === index ? "max-h-96" : "max-h-0"
               }`}
             >
-              <div className="px-3 md:px-6 pb-3 md:pb-5 pt-1 md:pt-2">
-                <p className="text-xs md:text-lg text-gray-600 leading-relaxed">{item.content}</p>
+              <div className="px-3 lg:px-6 pb-3 lg:pb-5 pt-1 lg:pt-2">
+                <p className="text-xs lg:text-lg text-gray-600 leading-relaxed">{item.content}</p>
               </div>
             </div>
           </div>

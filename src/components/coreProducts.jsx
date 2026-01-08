@@ -42,24 +42,24 @@ export default function CoreProducts() {
     <>
       <div
         ref={containerRef}
-        className="body pb-20 md:pb-30 py-10 md:py-20 px-3 md:px-5 w-full h-[80vh] bg-white relative overflow-hidden"
+        className="body pb-20 lg:pb-30 py-10 lg:py-20 px-3 lg:px-5 w-full h-[80vh] bg-white relative overflow-hidden"
       >
         <div className="max-w-7xl mx-auto relative h-full">
           {/* Card 1 */}
-          <div className="card1 w-full max-w-7xl h-full absolute inset-0 bg-[#ffffff] border border-gray-200 rounded-3xl flex flex-col md:flex-row overflow-hidden shadow-lg">
-            <div className="w-full  md:w-1/2 p-5 md:p-10 md:pr-30 flex flex-col justify-center text-[#093653] bg-white">
+          <div className="card1 w-full max-w-7xl h-full absolute inset-0 bg-[#ffffff] border border-gray-200 rounded-3xl flex flex-col lg:flex-row overflow-hidden shadow-lg">
+            <div className="w-full  lg:w-1/2 p-5 lg:p-10 lg:pr-30 flex flex-col justify-center text-[#093653] bg-white">
               <IconFileInvoice
-                className="bg-[#56cb99] p-3 rounded-full mb-5 text-white w-20 h-20 md:w-24 md:h-24"
+                className="bg-[#b2cb56] p-3 rounded-full mb-5 text-white w-20 h-20 lg:w-24 lg:h-24"
                 stroke={1.5}
               />
-              <h3 className="text-2xl md:text-4xl font-semibold mb-4">
+              <h3 className="text-2xl lg:text-4xl font-semibold mb-4">
                 Smart Invoicing
               </h3>
-              <p className="text-sm md:text-lg mb-6 opacity-90">
+              <p className="text-sm lg:text-lg mb-6 opacity-90">
                 Create, send, and track professional invoices effortlessly.
                 Automate reminders, manage taxes, and get paid faster.
               </p>
-              <ul className="space-y-3 text-sm md:text-lg">
+              <ul className="space-y-3 text-sm lg:text-lg">
                 <li className="flex items-center gap-3">
                   <IconCheck size={22} className="text-[#56cb99]" />
                   GST-ready invoices
@@ -77,26 +77,34 @@ export default function CoreProducts() {
                   Real-time invoice tracking
                 </li>
               </ul>
-              <button className="text-sm md:text-lg mt-8 w-fit bg-[#093653] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#093653dd] transition">
+              <button className="text-sm lg:text-lg mt-8 w-fit bg-[#093653] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#093653dd] transition">
                 Explore Invoicing
               </button>
             </div>
-            <div className="w-full md:w-1/2 relative flex items-center justify-center bg-white"></div>
-            <div className="absolute -bottom-5 -right-5 md:w-192 md:h-148 bg-green-300 rounded-tl-4xl opacity-70 border overflow-hidden"><img className="w-full h-full bg-cover" src="src/assets/SmartInvoicing.png" alt="" /></div>
+            <div className="w-full lg:w-1/2 relative flex items-center justify-center bg-white"></div>
+            <div className="absolute -bottom-5 -right-5 lg:w-192 lg:h-148 bg-[#5faf4b] rounded-tl-4xl opacity-70  overflow-hidden">
+              <img
+                className="w-full h-full bg-cover"
+                src="https://imgs.search.brave.com/AaJWzEOHkmJdTLG_4zVwIGt9F4NZJGFoG_1OBBQ3Rxk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMTQ1/NDUzMTgwNC9waG90/by9idXNpbmVzc21h/bi1oYW5kLWhvbGRp/bmctdGFibGV0LXRo/ZW4tbGFuZC10cmVl/cy1hbmQtdGFsbC1i/dWlsZGluZ3Mtb24t/aXQtc2VsbGluZy1y/ZWFsLWVzdGF0ZS53/ZWJwP2E9MSZiPTEm/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9Y1F5/bmpKcS1ma092NTIt/N29zMEhkWmE1bFRl/bFFzTGRJQWExYXNx/YXJGVT0"
+                alt=""
+              />
+            </div>
           </div>
           {/* Card 2 */}
-          <div className="card2 w-full max-w-7xl h-full absolute inset-0 translate-y-180 bg-[#ffffff] border border-gray-200 rounded-3xl flex flex-col md:flex-row overflow-hidden shadow-lg">
-            <div className="w-full md:w-1/2 p-5 md:p-10 md:pr-30 flex flex-col justify-center text-[#093653] bg-white">
+          <div className="card2 w-full max-w-7xl h-full absolute inset-0 translate-y-180 bg-[#ffffff] border border-gray-200 rounded-3xl flex flex-col lg:flex-row overflow-hidden shadow-lg">
+            <div className="w-full lg:w-1/2 p-5 lg:p-10 lg:pr-30 flex flex-col justify-center text-[#093653] bg-white">
               <IconCreditCard
-                className="bg-[#56cb99] p-3 rounded-full mb-5 text-white w-20 h-20 md:w-24 md:h-24"
+                className="bg-[#56cb99] p-3 rounded-full mb-5 text-white w-20 h-20 lg:w-24 lg:h-24"
                 stroke={1.5}
               />
-              <h3 className="text-2xl md:text-4xl font-semibold mb-4">Subscriptions</h3>
-              <p className="text-sm md:text-lg mb-6 opacity-90">
+              <h3 className="text-2xl lg:text-4xl font-semibold mb-4">
+                Subscriptions
+              </h3>
+              <p className="text-sm lg:text-lg mb-6 opacity-90">
                 Manage recurring revenue with flexible plans, automated billing
                 cycles, and customer self-service.
               </p>
-              <ul className="space-y-3 text-sm md:text-lg">
+              <ul className="space-y-3 text-sm lg:text-lg">
                 <li className="flex items-center gap-3">
                   <IconCheck size={22} className="text-[#56cb99]" />
                   Easy Access
@@ -114,27 +122,35 @@ export default function CoreProducts() {
                   Regular Updates
                 </li>
               </ul>
-              <button className="text-sm md:text-lg mt-8 w-fit bg-[#093653] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#093653dd] transition">
+              <button className="text-sm lg:text-lg mt-8 w-fit bg-[#093653] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#093653dd] transition">
                 Explore Subscriptions
               </button>
             </div>
-            <div className="w-full md:w-1/2 relative flex items-center justify-center bg-white"></div>
-            <div className="absolute -bottom-5 -right-5 md:w-192 md:h-148 bg-green-300 rounded-tl-4xl opacity-70"></div>
+            <div className="w-full lg:w-1/2 relative flex items-center justify-center bg-white"></div>
+            <div className="absolute -bottom-5 -right-5 lg:w-192 lg:h-148 bg-[#5faf4b] rounded-tl-4xl opacity-70  overflow-hidden">
+              <img
+                className="w-full h-full bg-cover"
+                src="https://imgs.search.brave.com/BZKRO_BT8Z1ZCYRsK1eZjUkdlsIWIG9nN9P66y7P29g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvMjIy/NTMyODM4MC9waG90/by9zdWJzY3JpcHRp/b24tcGxhbi1wcmlj/aW5nLWZvci1lZHVj/YXRpb24tYW5kLWJ1/c2luZXNzLXN1YnNj/cmlwdGlvbi1wbGFu/LW9mZmVycy1leGNs/dXNpdmUuanBnP3M9/NjEyeDYxMiZ3PTAm/az0yMCZjPWFhN3p2/Zy1oNHpFOHRMcXdY/WlpKbDNGWGFYRzNf/dERhR1FMVmVvYUpa/cEU9"
+                alt=""
+              />
+            </div>
           </div>
 
           {/* Card 3 */}
-          <div className="card3 w-full max-w-7xl h-full absolute inset-0 translate-y-300 bg-[#ffffff] border border-gray-200 rounded-3xl flex flex-col md:flex-row overflow-hidden shadow-lg">
-            <div className="w-full md:w-1/2 p-5 md:p-10 md:pr-30 flex flex-col justify-center text-[#093653] bg-white">
+          <div className="card3 w-full max-w-7xl h-full absolute inset-0 translate-y-300 bg-[#ffffff] border border-gray-200 rounded-3xl flex flex-col lg:flex-row overflow-hidden shadow-lg">
+            <div className="w-full lg:w-1/2 p-5 lg:p-10 lg:pr-30 flex flex-col justify-center text-[#093653] bg-white">
               <IconChartArea
-                className="bg-[#56cb99] p-3 rounded-full mb-5 text-white w-20 h-20 md:w-24 md:h-24"
+                className="bg-[#cb7156] p-3 rounded-full mb-5 text-white w-20 h-20 lg:w-24 lg:h-24"
                 stroke={1.5}
               />
-              <h3 className="text-2xl md:text-4xl font-semibold mb-4">Analytics</h3>
-              <p className="text-sm md:text-lg mb-6 opacity-90">
+              <h3 className="text-2xl lg:text-4xl font-semibold mb-4">
+                Analytics
+              </h3>
+              <p className="text-sm lg:text-lg mb-6 opacity-90">
                 Visualize your revenue, customers, and growth with real-time
                 dashboards and exportable reports.
               </p>
-              <ul className="space-y-3 text-sm md:text-lg">
+              <ul className="space-y-3 text-sm lg:text-lg">
                 <li className="flex items-center gap-3">
                   <IconCheck size={22} className="text-[#56cb99]" />
                   Analytics means understanding data
@@ -152,27 +168,34 @@ export default function CoreProducts() {
                   Saves time and money
                 </li>
               </ul>
-              <button className="text-sm md:text-lg mt-8 w-fit bg-[#093653] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#093653dd] transition">
+              <button className="text-sm lg:text-lg mt-8 w-fit bg-[#093653] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#093653dd] transition">
                 Explore Analytics
               </button>
             </div>
-            <div className="w-full md:w-1/2 relative flex items-center justify-center bg-white"></div>
-            <div className="absolute -bottom-5 -right-5 md:w-192 md:h-148 bg-green-300 rounded-tl-4xl opacity-70"></div>
-          </div>
+            <div className="w-full lg:w-1/2 relative flex items-center justify-center bg-white"></div>
+            <div className="absolute -bottom-5 -right-5 lg:w-192 lg:h-148 bg-[#5faf4b] rounded-tl-4xl opacity-70  overflow-hidden">
+              <img
+                className="w-full h-full bg-cover"
+                src="https://imgs.search.brave.com/7TiigmEAoguzxt1PmzbADiePGwQo2rmK_OoHnFeTTws/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMjQv/ODY4LzcwMC9zbWFs/bC93b3JraW5nLWRh/dGEtYW5hbHl0aWNz/LWFuZC1kYXRhLW1h/bmFnZW1lbnQtc3lz/dGVtcy1hbmQtbWV0/cmljcy1jb25uZWN0/ZWQtdG8tY29ycG9y/YXRlLXN0cmF0ZWd5/LWRhdGFiYXNlLWZv/ci1maW5hbmNlLWlu/dGVsbGlnZW5jZS1i/dXNpbmVzcy1hbmFs/eXRpY3Mtd2l0aC1r/ZXktcGVyZm9ybWFu/Y2UtaW5kaWNhdG9y/cy1zb2NpYWwtbmV0/d29yay1waG90by5q/cGc"
+                alt=""
+              />
+            </div>          </div>
 
           {/* Card 4 */}
-          <div className="card4 w-full max-w-7xl h-full absolute inset-0 translate-y-450 bg-[#ffffff] border border-gray-200 rounded-3xl flex flex-col md:flex-row overflow-hidden shadow-lg">
-            <div className="w-full md:w-1/2 p-5 md:p-10 md:pr-30 flex flex-col justify-center text-[#093653] bg-white">
+          <div className="card4 w-full max-w-7xl h-full absolute inset-0 translate-y-450 bg-[#ffffff] border border-gray-200 rounded-3xl flex flex-col lg:flex-row overflow-hidden shadow-lg">
+            <div className="w-full lg:w-1/2 p-5 lg:p-10 lg:pr-30 flex flex-col justify-center text-[#093653] bg-white">
               <IconUsers
-                className="bg-[#56cb99] p-3 rounded-full mb-5 text-white w-20 h-20 md:w-24 md:h-24"
+                className="bg-[#565ecb] p-3 rounded-full mb-5 text-white w-20 h-20 lg:w-24 lg:h-24"
                 stroke={1.5}
               />
-              <h3 className="text-2xl md:text-4xl font-semibold mb-4">Customer Portal</h3>
-              <p className="text-sm md:text-lg mb-6 opacity-90">
+              <h3 className="text-2xl lg:text-4xl font-semibold mb-4">
+                Customer Portal
+              </h3>
+              <p className="text-sm lg:text-lg mb-6 opacity-90">
                 Empower your customers to manage subscriptions, view invoices,
                 and update payment methods securely.
               </p>
-              <ul className="space-y-3 text-sm md:text-lg">
+              <ul className="space-y-3 text-sm lg:text-lg">
                 <li className="flex items-center gap-3">
                   <IconCheck size={22} className="text-[#56cb99]" />
                   24/7 Access
@@ -190,13 +213,18 @@ export default function CoreProducts() {
                   Support & Communication
                 </li>
               </ul>
-              <button className="text-sm md:text-lg mt-8 w-fit bg-[#093653] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#093653dd] transition">
+              <button className="text-sm lg:text-lg mt-8 w-fit bg-[#093653] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#093653dd] transition">
                 Explore Portal
               </button>
             </div>
-            <div className="w-full md:w-1/2 relative flex items-center justify-center bg-white"></div>
-            <div className="absolute -bottom-5 -right-5 md:w-192 md:h-148 bg-green-300 rounded-tl-4xl opacity-70"></div>
-          </div>
+            <div className="w-full lg:w-1/2 relative flex items-center justify-center bg-white"></div>
+            <div className="absolute -bottom-5 -right-5 lg:w-192 lg:h-148 bg-[#5faf4b] rounded-tl-4xl opacity-70  overflow-hidden">
+              <img
+                className="w-full h-full bg-cover"
+                src="https://imgs.search.brave.com/sjf0hC1FUmYY8cGIwjfIgfREArU7m9xrlqpnX9ysGIM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taXIt/czMtY2RuLWNmLmJl/aGFuY2UubmV0L3By/b2plY3RzLzQwNC80/YjA2NGYyMzEyNzE2/MjMuWTNKdmNDdzRN/RGdzTmpNeUxEQXNN/QS5wbmc"
+                alt=""
+              />
+            </div>          </div>
         </div>
       </div>
     </>
