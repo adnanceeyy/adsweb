@@ -88,7 +88,7 @@ export default function Products() {
                 delay: index * 0.15,
                 ease: "easeOut",
               }}
-              className="bg-[#d9ffee0e] border border-gray-200 h-40 lg:h-65 rounded-xl lg:rounded-3xl flex flex-col items-center justify-center p-2 lg:p-10 gap-1 lg:gap-2"
+              className="bg-[#d9ffee0e] border border-gray-200 h-40 lg:h-65 rounded-xl lg:rounded-3xl flex flex-col items-center justify-center p-2 lg:p-8 gap-1 lg:gap-2"
             >
               {feature.icon}
               <h3 className="text-xl lg:text-2xl font-semibold text-[#0e527f]">
