@@ -41,7 +41,7 @@ const datas = [
     icon: <IconDeviceMobileFilled size={45} stroke={1} className="text-white" />,
   },
 ];
-
+ 
 export default function About() {
   return (
     <div className="w-full h-auto p-5 lg:pb-10 bg-white overflow-x-hidden">
@@ -68,7 +68,7 @@ export default function About() {
         {datas.map((data, index) => (
           <motion.div
             key={index}
-            className="w-75 p-4 py-4 rounded-lg lg:w-76 bg-white border border-[#7fd46a] transition duration-300 flex gap-4 mx-auto mb-6 lg:mb-0 items-center"
+            className="w-75 p-3 py-3 rounded-lg lg:w-76 bg-white border border-[#7fd46a] transition duration-300 flex gap-4 mx-auto mb-6 lg:mb-0 items-center"
             initial={{ opacity: 0, y: 80 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-50px" }}

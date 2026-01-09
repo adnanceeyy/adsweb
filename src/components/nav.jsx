@@ -78,7 +78,7 @@ export default function Nav() {
           <div className="flex-shrink-0">
             <Link to="/">
               <img
-                className="transition-all duration-300 h-5 lg:h-7 w-auto"
+                className="transition-all duration-300 h-5 lg:h-6 w-auto"
                 src={
                   isTransparent
                     ? "/assets/logoandname.png"
