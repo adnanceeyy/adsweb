@@ -1,6 +1,8 @@
 import React from "react";
 import footerImage from "/assets/fbg.jpeg";
 import {
+  IconBrandFacebook,
+  IconBrandFacebookFilled,
   IconBrandInstagramFilled,
   IconBrandLinkedinFilled,
   IconBrandWhatsappFilled,
@@ -21,7 +23,7 @@ export default function Footbar() {
         </div>
         <div className="items-center justify-start lg:justify-center flex gap-5">
           <Link to="/contact">
-            <button className="bg-white text-[#197092] px-4 py-2 text-base lg:px-3 lg:py-1 lg:text-lg font-semibold rounded-md">
+            <button className="bg-white text-[#197092] cursor-pointer px-4 py-2 text-base lg:px-3 lg:py-1 lg:text-lg font-semibold rounded-md">
               Contact Us
             </button>
           </Link>
@@ -37,7 +39,7 @@ export default function Footbar() {
             books
           </p>
           <Link to="/demo">
-          <button className="bg-white text-[#197092] font-semibold px-1 py-2 lg:px-4 lg:py-3 mr-32 lg:mr-10 text-base rounded-md">
+          <button className="bg-white cursor-pointer text-[#197092] font-semibold px-1 py-2 lg:px-4 lg:py-3 mr-32 lg:mr-10 text-base rounded-md">
             Request Demo
           </button>
           </Link>
@@ -48,41 +50,41 @@ export default function Footbar() {
             <h3 className="text-white font-semibold mb-2 lg:mb-3 text-base lg:text-lg ">
               Quick Links
             </h3>
-            <p className="text-sm lg:text-base">Home</p>
-            <p className="text-sm lg:text-base">About</p>
-            <p className="text-sm lg:text-base">Pricing</p>
-            <p className="text-sm lg:text-base">Products</p>
-            <p className="text-sm lg:text-base">Contact</p>
+            <a href="/" className="text-sm lg:text-base hover:underline">Home</a>
+            <Link to="/about" className="text-sm lg:text-base hover:underline">About</Link>
+            <Link to="/pricing" className="text-sm lg:text-base hover:underline">Pricing</Link>
+            <Link to="/products" className="text-sm lg:text-base hover:underline">Products</Link>
+            <Link to="/contact" className="text-sm lg:text-base hover:underline">Contact</Link>
           </div>
           <div className="p-3 px-0 lg:px-10 flex flex-col gap-2 lg:gap-3 text-white">
             <h3 className="text-white font-semibold mb-2 lg:mb-3 text-base lg:text-lg ">Products</h3>
-            <p className="text-sm lg:text-base">Invoicing</p>
-            <p className="text-sm lg:text-base">Payments</p>
-            <p className="text-sm lg:text-base">Subscriptions</p>
-            <p className="text-sm lg:text-base">Analytics</p>
+            <Link to="/products" className="text-sm lg:text-base">Invoicing</Link>
+            <Link to="/products" className="text-sm lg:text-base">Payments</Link>
+            <Link to="/products" className="text-sm lg:text-base">Subscriptions</Link>
+            <Link to="/products" className="text-sm lg:text-base">Analytics</Link>
           </div>
           <div className="p-3 px-0 lg:px-10 flex flex-col gap-2 lg:gap-3 text-white">
             <h3 className="text-white font-semibold mb-2 lg:mb-3 text-base lg:text-lg ">Support</h3>
-            <p className="text-sm lg:text-base">Help Center</p>
-            <p className="text-sm lg:text-base">Request Demo</p>
-            <p className="text-sm lg:text-base">Contact Support</p>
+            <Link to="/contact" className="text-sm lg:text-base">Help Center</Link>
+            <Link to="/demo" className="text-sm lg:text-base">Request Demo</Link>
+            <Link to="/contact" className="text-sm lg:text-base">Contact Support</Link>
           </div>
           <div className="p-3 px-0 lg:px-10 flex flex-col gap-2 lg:gap-3 text-white">
             <h3 className="text-white font-semibold mb-2 lg:mb-3 text-base lg:text-lg ">
               Follow us
             </h3>
-            <p className="flex gap-3 text-sm lg:text-base">
+           <Link to="https://www.instagram.com/finanxer.ai/" className="flex gap-3 text-sm lg:text-base">
               <IconBrandInstagramFilled />
               Instagram
-            </p>
-            <p className="flex gap-3 text-sm lg:text-base">
-              <IconBrandLinkedinFilled />
-              Linkedin
-            </p>
-            <p className="flex gap-3 text-sm lg:text-base">
+            </Link>
+            <Link to="https://www.facebook.com/share/1BbqxkbCFs/" className="flex gap-3 text-sm lg:text-base">
+              <IconBrandFacebookFilled />
+              Facebook
+            </Link>
+            <Link to="https://wa.me/919074917732" className="flex gap-3 text-sm lg:text-base">
               <IconBrandWhatsappFilled />
               Whatsapp
-            </p>
+            </Link>
           </div>
         </div>
       </div>

@@ -21,7 +21,7 @@ export default function Mainpage() {
 
   return (
     <div className="behavior">
-      <Home />
+      <Home  />
       <About />
       <CoreProducts />
       <Keys />

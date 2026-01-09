@@ -137,7 +137,7 @@ export default function Demopage() {
                       value={formData.firstName}
                       onChange={handleChange}
                       required
-                      className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
+                      className="px-2 py-2 text-sm lg:text-base lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                     />
                   </div>
                   <div className="flex flex-col">
@@ -151,7 +151,7 @@ export default function Demopage() {
                       placeholder="Last Name"
                       value={formData.lastName}
                       onChange={handleChange}
-                      className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
+                      className="px-2 py-2 text-sm lg:text-base lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                     />
                   </div>
                 </div>
@@ -172,7 +172,7 @@ export default function Demopage() {
                       placeholder="Company Name"
                       value={formData.company}
                       onChange={handleChange}
-                      className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
+                      className="px-2 py-2 text-sm lg:text-base lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                     />
                   </div>
                   <div className="flex flex-col">
@@ -187,7 +187,7 @@ export default function Demopage() {
                       placeholder="+91 98765 43210"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
+                      className="px-2 py-2 text-sm lg:text-base lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                     />
                   </div>
                 </div>
@@ -200,7 +200,7 @@ export default function Demopage() {
                     </label>
                     <Listbox value={selectedSize} onChange={setSelectedSize}>
                       <div className="relative">
-                        <Listbox.Button className="relative w-full px-2 py-2 lg:px-3 lg:py-2 text-left bg-white border border-gray-300 rounded-xl  focus:outline-none text-sm lg:text-lg transition">
+                        <Listbox.Button className="relative w-full px-2 py-2 lg:px-3 lg:py-2 text-left bg-white border border-gray-300 rounded-xl  focus:outline-none text-sm lg:text-base transition">
                           <span className="block truncate">
                             {selectedSize.label}
                           </span>
@@ -240,7 +240,7 @@ export default function Demopage() {
                     </label>
                     <Listbox value={selectedTime} onChange={setSelectedTime}>
                       <div className="relative">
-                        <Listbox.Button className="relative w-full px-2 py-2 lg:px-3 lg:py-2 text-left bg-white border border-gray-300 rounded-xl  focus:outline-none text-sm lg:text-lg transition">
+                        <Listbox.Button className="relative w-full px-2 py-2 lg:px-3 lg:py-2 text-left bg-white border border-gray-300 rounded-xl  focus:outline-none text-sm lg:text-base transition">
                           <span className="block truncate">
                             {selectedTime.label}
                           </span>
@@ -288,7 +288,7 @@ export default function Demopage() {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl lg:rounded-xl focus:outline-none transition"
+                    className="px-2 py-2 text-sm lg:text-base lg:px-3 lg:py-2 border border-gray-300 rounded-xl lg:rounded-xl focus:outline-none transition"
                   />
                 </div>
 
@@ -303,7 +303,7 @@ export default function Demopage() {
                     placeholder="Subject"
                     value={formData.subject}
                     onChange={handleChange}
-                    className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
+                    className="px-2 py-2 text-sm lg:text-base lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                   />
                 </div>
 
@@ -319,7 +319,7 @@ export default function Demopage() {
                     value={formData.message}
                     onChange={handleChange}
                     required
-                    className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  resize-none focus:outline-none transition"
+                    className="px-2 py-2 text-sm lg:text-base lg:px-3 lg:py-2 border border-gray-300 rounded-xl  resize-none focus:outline-none transition"
                   />
                 </div>
 

@@ -106,7 +106,7 @@ export default function Contactpage() {
                       placeholder="First Name"
                       value={formData.firstName}
                       onChange={handleChange}
-                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
+                      className="px-2 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                       required
                     />
                   </div>
@@ -123,7 +123,7 @@ export default function Contactpage() {
                       placeholder="Last Name"
                       value={formData.lastName}
                       onChange={handleChange}
-                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
+                      className="px-2 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     />
                   </div>
                 </div>
@@ -144,7 +144,7 @@ export default function Contactpage() {
                       placeholder="Company Name"
                       value={formData.company}
                       onChange={handleChange}
-                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
+                      className="px-2 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     />
                   </div>
                   <div className="flex flex-col">
@@ -160,7 +160,7 @@ export default function Contactpage() {
                       placeholder="+91 98765 43210"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
+                      className="px-2 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     />
                   </div>
                 </div>
@@ -179,7 +179,7 @@ export default function Contactpage() {
                     placeholder="Email Address"
                     value={formData.email}
                     onChange={handleChange}
-                    className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
+                    className="px-2 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     required
                   />
                 </div>
@@ -198,7 +198,7 @@ export default function Contactpage() {
                     placeholder="Subject"
                     value={formData.subject}
                     onChange={handleChange}
-                    className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
+                    className="px-2 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                   />
                 </div>
 
@@ -216,7 +216,7 @@ export default function Contactpage() {
                     placeholder="Tell us how we can help you..."
                     value={formData.message}
                     onChange={handleChange}
-                    className="px-3 py-2 border border-gray-300 rounded-xl resize-none focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
+                    className="px-2 py-2 border border-gray-300 rounded-xl resize-none focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     required
                   />
                 </div>

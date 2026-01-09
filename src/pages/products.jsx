@@ -39,7 +39,7 @@ export default function Products() {
       </div>
 
       {/* Additional Features Section */}
-      <div className="px-8 lg:px-40 w-full h-auto pb-10 lg:pb-20">
+      <div className="px-8 lg:px-30 w-full h-auto pb-10 lg:pb-20">
         <motion.div
           initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -55,25 +55,25 @@ export default function Products() {
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 lg:p-3 gap-2 lg:gap-3">
+        <div className="grid  grid-cols-2 lg:grid-cols-4 lg:p-3 gap-2 lg:gap-4">
           {[
             {
-              icon: <IconDeviceMobile stroke={1.3} className="w-15 text-[#5faf4b] h-15 lg:w-25 lg:h-25" />,
+              icon: <IconDeviceMobile stroke={1.3} className="w-15 text-[#5faf4b] h-15 lg:w-18 lg:h-18" />,
               title: "Mobile App", 
               desc: "Manage your billing on the go with our mobile applications",
             },
             {
-              icon: <IconWorld stroke={1.3} className="w-15 text-[#5faf4b] h-15 lg:w-25 lg:h-25" />,
+              icon: <IconWorld stroke={1.3} className="w-15 text-[#5faf4b] h-15 lg:w-18 lg:h-18" />,
               title: "MultiCurren",
               desc: "Support for 100+ currencies and automatic exchange rates",
             },
             {
-              icon: <IconShield stroke={1.3} className="w-15 text-[#5faf4b] h-15 lg:w-25 lg:h-25" />,
+              icon: <IconShield stroke={1.3} className="w-15 text-[#5faf4b] h-15 lg:w-18 lg:h-18" />,
               title: "Security",
               desc: "Bank-grade security with SOC 2 compliance and encryption",
             },
             {
-              icon: <IconBolt stroke={1.3} className="w-15 text-[#5faf4b] h-15 lg:w-25 lg:h-25" />,
+              icon: <IconBolt stroke={1.3} className="w-15 text-[#5faf4b] h-15 lg:w-18 lg:h-18" />,
               title: "Integrations",
               desc: "Connect with 500+ apps and tools you already use",
             },
@@ -88,7 +88,7 @@ export default function Products() {
                 delay: index * 0.15,
                 ease: "easeOut",
               }}
-              className="bg-[#d9ffee0e] border border-gray-200 h-40 lg:h-65 rounded-xl lg:rounded-3xl flex flex-col items-center justify-center p-2 lg:p-8 gap-1 lg:gap-2"
+              className="bg-[#d9ffee0e]  border border-gray-200 h-40 lg:h-65 rounded-xl lg:rounded-3xl flex flex-col items-center justify-center p-2 lg:p-8 xl:p-2 gap-1 lg:gap-2"
             >
               {feature.icon}
               <h3 className="text-xl lg:text-2xl font-semibold text-[#0e527f]">

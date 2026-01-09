@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 export default function Home() {
   
   return (
-    <div className="w-full min-h-[103vh] lg:min-h-[110vh] overflow-x-hidden overflow-y-hidden">
+    <div className="w-full min-h-[103vh] lg:min-h-[110vh] overflow-x-hidden overflow-y-hidden ">
       <div
         className="relative h-[95vh] lg:h-[120vh] w-full bg-cover bg-center bg-no-repeat flex flex-col items-center text-center px-6 sm:px-12"
         style={{ backgroundImage: `url(${backgroundImage})` }}
@@ -15,7 +15,7 @@ export default function Home() {
 
         {/* Animated Hero Content */}
         <motion.div
-          className="relative z-10 max-w-5xl w-full pt-28 lg:pt-40"
+          className="relative z-10 max-w-5xl w-full pt-28 lg:pt-40 "
           initial={{ opacity: 0, y: 100 }} // Start 100px below and invisible
           animate={{ opacity: 1, y: 0 }} // Move to default position and fade in
           transition={{ duration: 1, ease: "easeOut" }}
