@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import CoreProducts from "../components/coreProducts";
 import {
@@ -10,6 +10,11 @@ import {
 import Footbar from "../components/footbar";
 
 export default function Products() {
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+  
   return (
     <div className="bg-white w-full h-auto pt-8 font-montserrat lg:pt-10">
       {/* Hero Section */}

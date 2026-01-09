@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import footerImage from "/assets/fbg.jpeg";
 import { Listbox } from "@headlessui/react";
@@ -26,6 +26,11 @@ const demoTimes = [
 ];
 
 export default function Demopage() {
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const [selectedSize, setSelectedSize] = useState(companySizes[0]);
   const [selectedTime, setSelectedTime] = useState(demoTimes[0]);
 
@@ -107,7 +112,7 @@ export default function Demopage() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.8, ease: "easeOut" }}
-              className="bg-white rounded-2xl lg:rounded-3xl shadow-lg border border-gray-200 p-4 lg:p-10 w-full lg:h-[110vh]"
+              className="bg-white rounded-2xl lg:rounded-3xl shadow-lg border border-gray-200 p-4 lg:p-10 w-full "
             >
               <h3 className="text-xl lg:text-3xl font-bold text-gray-900 lg:mb-2">
                 Schedule Your Demo
@@ -128,11 +133,11 @@ export default function Demopage() {
                       id="firstName"
                       name="firstName"
                       type="text"
-                      placeholder="John"
+                      placeholder="First Name"
                       value={formData.firstName}
                       onChange={handleChange}
                       required
-                      className="px-1 py-1 text-sm lg:text-lg lg:px-4 lg:py-3 border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none transition"
+                      className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                     />
                   </div>
                   <div className="flex flex-col">
@@ -143,10 +148,10 @@ export default function Demopage() {
                       id="lastName"
                       name="lastName"
                       type="text"
-                      placeholder="Doe"
+                      placeholder="Last Name"
                       value={formData.lastName}
                       onChange={handleChange}
-                      className="px-2 py-2 text-sm lg:text-lg lg:px-4 lg:py-3 border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none transition"
+                      className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                     />
                   </div>
                 </div>
@@ -164,40 +169,38 @@ export default function Demopage() {
                       id="company"
                       name="company"
                       type="text"
-                      placeholder="Acme Corp"
+                      placeholder="Company Name"
                       value={formData.company}
                       onChange={handleChange}
-                      className="px-2 py-2 text-sm lg:text-lg lg:px-4 lg:py-3 border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none transition"
+                      className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                     />
                   </div>
                   <div className="flex flex-col">
                     <label className="text-xs lg:text-sm font-medium text-gray-700 mb-1 lg:mb-2">
                       Phone Number{" "}
-                      <span className="text-gray-500 font-normal">
-                        (optional)
-                      </span>
+                      
                     </label>
                     <input
                       id="phone"
                       name="phone"
                       type="tel"
-                      placeholder="+1 (555) 123-4567"
+                      placeholder="+91 98765 43210"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="px-2 py-2 text-sm lg:text-lg lg:px-4 lg:py-3 border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none transition"
+                      className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                     />
                   </div>
                 </div>
 
                 {/* Company Size & Demo Time */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 ">
                   <div className="flex flex-col">
                     <label className="text-xs lg:text-sm font-medium text-gray-700 mb-1 lg:mb-2">
                       Company Size
                     </label>
                     <Listbox value={selectedSize} onChange={setSelectedSize}>
                       <div className="relative">
-                        <Listbox.Button className="relative w-full px-2 py-2 lg:px-4 lg:py-3 text-left bg-white border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none text-sm lg:text-lg transition">
+                        <Listbox.Button className="relative w-full px-2 py-2 lg:px-3 lg:py-2 text-left bg-white border border-gray-300 rounded-xl  focus:outline-none text-sm lg:text-lg transition">
                           <span className="block truncate">
                             {selectedSize.label}
                           </span>
@@ -205,7 +208,7 @@ export default function Demopage() {
                             <ChevronDownIcon className="w-5 h-5 text-gray-400" />
                           </span>
                         </Listbox.Button>
-                        <Listbox.Options className="absolute text-sm z-20 mt-1 lg:mt-2 w-full overflow-auto bg-white border border-gray-200 rounded-xl lg:rounded-2xl shadow-lg max-h-60 py-1 focus:outline-none">
+                        <Listbox.Options className="absolute text-sm z-20 mt-1 lg:mt-2 w-full overflow-auto bg-white border border-gray-200 rounded-xl  shadow-lg max-h-60 py-1 focus:outline-none">
                           {companySizes.map((size) => (
                             <Listbox.Option
                               key={size.value}
@@ -237,7 +240,7 @@ export default function Demopage() {
                     </label>
                     <Listbox value={selectedTime} onChange={setSelectedTime}>
                       <div className="relative">
-                        <Listbox.Button className="relative w-full px-2 py-2 lg:px-4 lg:py-3 text-left bg-white border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none text-sm lg:text-lg transition">
+                        <Listbox.Button className="relative w-full px-2 py-2 lg:px-3 lg:py-2 text-left bg-white border border-gray-300 rounded-xl  focus:outline-none text-sm lg:text-lg transition">
                           <span className="block truncate">
                             {selectedTime.label}
                           </span>
@@ -245,7 +248,7 @@ export default function Demopage() {
                             <ChevronDownIcon className="w-5 h-5 text-gray-400" />
                           </span>
                         </Listbox.Button>
-                        <Listbox.Options className="absolute text-sm z-20 mt-1 lg:mt-2 w-full overflow-auto bg-white border border-gray-200 rounded-xl lg:rounded-2xl shadow-lg max-h-60 py-1 focus:outline-none">
+                        <Listbox.Options className="absolute text-sm z-20 mt-1 lg:mt-2 w-full overflow-auto bg-white border border-gray-200 rounded-xl  shadow-lg max-h-60 py-1 focus:outline-none">
                           {demoTimes.map((time) => (
                             <Listbox.Option
                               key={time.value}
@@ -281,11 +284,11 @@ export default function Demopage() {
                     id="email"
                     name="email"
                     type="email"
-                    placeholder="john@example.com"
+                    placeholder="Email Address"
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="px-2 py-2 text-sm lg:text-lg lg:px-4 lg:py-3 border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none transition"
+                    className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl lg:rounded-xl focus:outline-none transition"
                   />
                 </div>
 
@@ -297,10 +300,10 @@ export default function Demopage() {
                     id="subject"
                     name="subject"
                     type="text"
-                    placeholder="What's this about?"
+                    placeholder="Subject"
                     value={formData.subject}
                     onChange={handleChange}
-                    className="px-2 py-2 text-sm lg:text-lg lg:px-4 lg:py-3 border border-gray-300 rounded-xl lg:rounded-2xl focus:outline-none transition"
+                    className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
                   />
                 </div>
 
@@ -308,7 +311,7 @@ export default function Demopage() {
                   <label className="text-xs lg:text-sm font-medium text-gray-700 mb-1 lg:mb-2">
                     Tell us about your billing needs
                   </label>
-                  <input
+                  <textarea
                     id="message"
                     name="message"
                     rows={5}
@@ -316,13 +319,13 @@ export default function Demopage() {
                     value={formData.message}
                     onChange={handleChange}
                     required
-                    className="px-2 py-2 text-sm lg:text-lg lg:px-4 lg:py-3 border border-gray-300 rounded-xl lg:rounded-2xl resize-none focus:outline-none transition"
+                    className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  resize-none focus:outline-none transition"
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full text-white bg-center bg-cover font-semibold py-2 rounded-xl lg:py-4 lg:rounded-2xl transition duration-200 shadow-md hover:shadow-lg hover:brightness-110"
+                  className="w-full  text-white bg-center bg-cover font-semibold py-2 rounded-xl lg:py-4  transition duration-200 shadow-md hover:shadow-lg hover:brightness-110"
                   style={{ backgroundImage: `url(${footerImage})` }}
                 >
                   Request Demo

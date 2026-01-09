@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import Footbar from "../components/footbar";
 import footerImage from "/assets/fbg.jpeg";
@@ -10,6 +10,11 @@ import {
 } from "@tabler/icons-react";
 
 export default function Contactpage() {
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -80,14 +85,14 @@ export default function Contactpage() {
               <h3 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
                 Send us a message
               </h3>
-              <p className="text-gray-600 mb-8">
+              <p className="text-gray-600 mb-4 lg:mb-8">
                 Fill out the form below and we'll get back to you as soon as
                 possible.
               </p>
 
-              <form className="space-y-6" onSubmit={handleSubmit}>
+              <form className="space-y-3 lg:space-y-6" onSubmit={handleSubmit}>
                 {/* Name Fields */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 lg:gap-6">
                   <div className="flex flex-col">
                     <label
                       htmlFor="firstName"
@@ -101,7 +106,7 @@ export default function Contactpage() {
                       placeholder="First Name"
                       value={formData.firstName}
                       onChange={handleChange}
-                      className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                       required
                     />
                   </div>
@@ -118,13 +123,13 @@ export default function Contactpage() {
                       placeholder="Last Name"
                       value={formData.lastName}
                       onChange={handleChange}
-                      className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     />
                   </div>
                 </div>
 
                 {/* Company & Phone */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 lg:gap-6">
                   <div className="flex flex-col">
                     <label
                       htmlFor="company"
@@ -139,7 +144,7 @@ export default function Contactpage() {
                       placeholder="Company Name"
                       value={formData.company}
                       onChange={handleChange}
-                      className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     />
                   </div>
                   <div className="flex flex-col">
@@ -155,7 +160,7 @@ export default function Contactpage() {
                       placeholder="+91 98765 43210"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     />
                   </div>
                 </div>
@@ -174,7 +179,7 @@ export default function Contactpage() {
                     placeholder="Email Address"
                     value={formData.email}
                     onChange={handleChange}
-                    className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                    className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     required
                   />
                 </div>
@@ -193,7 +198,7 @@ export default function Contactpage() {
                     placeholder="Subject"
                     value={formData.subject}
                     onChange={handleChange}
-                    className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                    className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                   />
                 </div>
 
@@ -211,7 +216,7 @@ export default function Contactpage() {
                     placeholder="Tell us how we can help you..."
                     value={formData.message}
                     onChange={handleChange}
-                    className="px-4 py-3 border border-gray-300 rounded-2xl resize-none focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                    className="px-3 py-2 border border-gray-300 rounded-xl resize-none focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     required
                   />
                 </div>
@@ -220,7 +225,7 @@ export default function Contactpage() {
                 <button
                   type="submit"
                   style={{ backgroundImage: `url(${footerImage})` }}
-                  className="w-full text-white bg-center bg-cover font-semibold py-4 rounded-2xl transition duration-200 shadow-md hover:shadow-lg hover:brightness-110"
+                  className="w-full text-white bg-center bg-cover font-semibold py-4 rounded-xl transition duration-200 shadow-md hover:shadow-lg hover:brightness-110"
                 >
                   Send Message
                 </button>

@@ -1,9 +1,10 @@
-import React from "react";
+
 import { motion } from "framer-motion";
 import backgroundImage from "/assets/bg.png";
 import { Link } from "react-router-dom";
 
 export default function Home() {
+  
   return (
     <div className="w-full min-h-[103vh] lg:min-h-[110vh] overflow-x-hidden">
       <div

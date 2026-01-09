@@ -1,10 +1,15 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import { IconCheck } from "@tabler/icons-react";
 import Accordiun from "../components/accordiun";
 import Footbar from "../components/footbar";
 
 export default function Pricingpage() {
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   return (
     <div className="bg-gray-50 min-h-screen font-montserrat pt-10 lg:pt-14">
       {/* Hero Section */}
