@@ -1,8 +1,12 @@
 import { IconAward, IconHeart, IconTarget } from "@tabler/icons-react";
 import { motion } from "framer-motion";
 import Footbar from "../components/footbar";
+import { useEffect } from "react";
 
 export default function About() {
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
   return (
     <div className="bg-white w-full h-auto pt-6 lg:pt-0">
       {/* Hero Section with Animation */}

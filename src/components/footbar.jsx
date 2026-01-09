@@ -5,6 +5,7 @@ import {
   IconBrandLinkedinFilled,
   IconBrandWhatsappFilled,
 } from "@tabler/icons-react";
+import { Link } from "react-router-dom";
 
 export default function Footbar() {
   return (
@@ -19,9 +20,12 @@ export default function Footbar() {
           </h2>
         </div>
         <div className="items-center justify-start lg:justify-center flex gap-5">
-          <button className="bg-white text-[#197092] px-4 py-2 text-base lg:px-3 lg:py-1 lg:text-lg font-semibold rounded-md">
-            Contact Us
-          </button>
+          <Link to="/contact">
+            <button className="bg-white text-[#197092] px-4 py-2 text-base lg:px-3 lg:py-1 lg:text-lg font-semibold rounded-md">
+              Contact Us
+            </button>
+          </Link>
+         
         </div>
       </div>
       <div className="w-auto lg:w-310 h-auto lg:h-100 mx-auto border-b border-[#f3f3f391] py-5 relative grid grid-cols-1 lg:grid-cols-5 gap-3 lg:gap-4">
@@ -32,9 +36,12 @@ export default function Footbar() {
             reports so you can focus on growing your business, not managing
             books
           </p>
+          <Link to="/demo">
           <button className="bg-white text-[#197092] font-semibold px-1 py-2 lg:px-4 lg:py-3 mr-32 lg:mr-10 text-base rounded-md">
             Request Demo
           </button>
+          </Link>
+
         </div>
         <div className="grid grid-cols-2 lg:grid-cols-4 col-span-4 gap-3 lg:gap-4 mt-6 lg:mt-0">
           <div className="p-3 px-0 lg:px-10 flex flex-col gap-2 lg:gap-3 text-white">

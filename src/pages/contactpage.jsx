@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import Footbar from "../components/footbar";
 import footerImage from "/assets/fbg.jpeg";
@@ -10,6 +10,11 @@ import {
 } from "@tabler/icons-react";
 
 export default function Contactpage() {
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -80,14 +85,14 @@ export default function Contactpage() {
               <h3 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
                 Send us a message
               </h3>
-              <p className="text-gray-600 mb-8">
+              <p className="text-gray-600 mb-4 lg:mb-8">
                 Fill out the form below and we'll get back to you as soon as
                 possible.
               </p>
 
-              <form className="space-y-6" onSubmit={handleSubmit}>
+              <form className="space-y-3 lg:space-y-6" onSubmit={handleSubmit}>
                 {/* Name Fields */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 lg:gap-6">
                   <div className="flex flex-col">
                     <label
                       htmlFor="firstName"
@@ -98,10 +103,10 @@ export default function Contactpage() {
                     <input
                       id="firstName"
                       type="text"
-                      placeholder="John"
+                      placeholder="First Name"
                       value={formData.firstName}
                       onChange={handleChange}
-                      className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                       required
                     />
                   </div>
@@ -115,16 +120,16 @@ export default function Contactpage() {
                     <input
                       id="lastName"
                       type="text"
-                      placeholder="Doe"
+                      placeholder="Last Name"
                       value={formData.lastName}
                       onChange={handleChange}
-                      className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     />
                   </div>
                 </div>
 
                 {/* Company & Phone */}
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 lg:gap-6">
                   <div className="flex flex-col">
                     <label
                       htmlFor="company"
@@ -136,10 +141,10 @@ export default function Contactpage() {
                     <input
                       id="company"
                       type="text"
-                      placeholder="Acme Corp"
+                      placeholder="Company Name"
                       value={formData.company}
                       onChange={handleChange}
-                      className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     />
                   </div>
                   <div className="flex flex-col">
@@ -148,15 +153,14 @@ export default function Contactpage() {
                       className="text-sm font-medium text-gray-700 mb-2"
                     >
                       Phone Number{" "}
-                      <span className="text-gray-500 font-normal">(optional)</span>
                     </label>
                     <input
                       id="phone"
                       type="tel"
-                      placeholder="+1 (555) 123-4567"
+                      placeholder="+91 98765 43210"
                       value={formData.phone}
                       onChange={handleChange}
-                      className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                      className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     />
                   </div>
                 </div>
@@ -172,10 +176,10 @@ export default function Contactpage() {
                   <input
                     id="email"
                     type="email"
-                    placeholder="john@example.com"
+                    placeholder="Email Address"
                     value={formData.email}
                     onChange={handleChange}
-                    className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                    className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     required
                   />
                 </div>
@@ -191,10 +195,10 @@ export default function Contactpage() {
                   <input
                     id="subject"
                     type="text"
-                    placeholder="What's this about?"
+                    placeholder="Subject"
                     value={formData.subject}
                     onChange={handleChange}
-                    className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                    className="px-3 py-2 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                   />
                 </div>
 
@@ -212,7 +216,7 @@ export default function Contactpage() {
                     placeholder="Tell us how we can help you..."
                     value={formData.message}
                     onChange={handleChange}
-                    className="px-4 py-3 border border-gray-300 rounded-2xl resize-none focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
+                    className="px-3 py-2 border border-gray-300 rounded-xl resize-none focus:outline-none focus:ring-2 focus:ring-green-700 focus:border-transparent transition"
                     required
                   />
                 </div>
@@ -221,7 +225,7 @@ export default function Contactpage() {
                 <button
                   type="submit"
                   style={{ backgroundImage: `url(${footerImage})` }}
-                  className="w-full text-white bg-center bg-cover font-semibold py-4 rounded-2xl transition duration-200 shadow-md hover:shadow-lg hover:brightness-110"
+                  className="w-full text-white bg-center bg-cover font-semibold py-4 rounded-xl transition duration-200 shadow-md hover:shadow-lg hover:brightness-110"
                 >
                   Send Message
                 </button>
@@ -256,10 +260,9 @@ export default function Contactpage() {
                   title: "Office Address",
                   content: (
                     <>
-                      <p>India</p>
-                      <p>7/1498A, KODAKKADAN HOUSE PANAI,</p>
-                      <p>ANAKKAYAM PO Munduparmba Malappuram Ernad</p>
-                      <p>Kerala 676509</p>
+                      <p>Hymode Workspace, Pushpa Junction</p>
+                      <p>Chalapuram, Kozhikode</p>
+                      <p>Kerala - 673002</p>
                     </>
                   ),
                 },
@@ -273,9 +276,9 @@ export default function Contactpage() {
                   title: "Email",
                   content: (
                     <>
-                      <p>Sales: sales@Finanxer.com</p>
-                      <p>Support: support@Finanxer.com</p>
-                      <p>General: hello@Finanxer.com</p>
+                      <p>Sales: sales@finanxerai.com</p>
+                      <p>Support: support@finanxerai.com</p>
+                      <p>General: hello@finanxerai.com</p>
                     </>
                   ),
                 },
