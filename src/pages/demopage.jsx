@@ -148,7 +148,7 @@ export default function Demopage() {
                       id="lastName"
                       name="lastName"
                       type="text"
-                      placeholder="Last Namee"
+                      placeholder="Last Name"
                       value={formData.lastName}
                       onChange={handleChange}
                       className="px-2 py-2 text-sm lg:text-lg lg:px-3 lg:py-2 border border-gray-300 rounded-xl  focus:outline-none transition"
