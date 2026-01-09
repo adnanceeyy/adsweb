@@ -98,7 +98,7 @@ export default function Contactpage() {
                     <input
                       id="firstName"
                       type="text"
-                      placeholder="John"
+                      placeholder="First Name"
                       value={formData.firstName}
                       onChange={handleChange}
                       className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
@@ -115,7 +115,7 @@ export default function Contactpage() {
                     <input
                       id="lastName"
                       type="text"
-                      placeholder="Doe"
+                      placeholder="Last Name"
                       value={formData.lastName}
                       onChange={handleChange}
                       className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
@@ -136,7 +136,7 @@ export default function Contactpage() {
                     <input
                       id="company"
                       type="text"
-                      placeholder="Acme Corp"
+                      placeholder="Company Name"
                       value={formData.company}
                       onChange={handleChange}
                       className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
@@ -148,12 +148,11 @@ export default function Contactpage() {
                       className="text-sm font-medium text-gray-700 mb-2"
                     >
                       Phone Number{" "}
-                      <span className="text-gray-500 font-normal">(optional)</span>
                     </label>
                     <input
                       id="phone"
                       type="tel"
-                      placeholder="+1 (555) 123-4567"
+                      placeholder="+91 98765 43210"
                       value={formData.phone}
                       onChange={handleChange}
                       className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
@@ -172,7 +171,7 @@ export default function Contactpage() {
                   <input
                     id="email"
                     type="email"
-                    placeholder="john@example.com"
+                    placeholder="Email Address"
                     value={formData.email}
                     onChange={handleChange}
                     className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
@@ -191,7 +190,7 @@ export default function Contactpage() {
                   <input
                     id="subject"
                     type="text"
-                    placeholder="What's this about?"
+                    placeholder="Subject"
                     value={formData.subject}
                     onChange={handleChange}
                     className="px-4 py-3 border border-gray-300 rounded-2xl focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent transition"
@@ -256,10 +255,9 @@ export default function Contactpage() {
                   title: "Office Address",
                   content: (
                     <>
-                      <p>India</p>
-                      <p>7/1498A, KODAKKADAN HOUSE PANAI,</p>
-                      <p>ANAKKAYAM PO Munduparmba Malappuram Ernad</p>
-                      <p>Kerala 676509</p>
+                      <p>Hymode Workspace, Pushpa Junction</p>
+                      <p>Chalapuram, Kozhikode</p>
+                      <p>Kerala - 673002</p>
                     </>
                   ),
                 },
@@ -273,9 +271,9 @@ export default function Contactpage() {
                   title: "Email",
                   content: (
                     <>
-                      <p>Sales: sales@Finanxer.com</p>
-                      <p>Support: support@Finanxer.com</p>
-                      <p>General: hello@Finanxer.com</p>
+                      <p>Sales: sales@finanxerai.com</p>
+                      <p>Support: support@finanxerai.com</p>
+                      <p>General: hello@finanxerai.com</p>
                     </>
                   ),
                 },
