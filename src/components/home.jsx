@@ -78,14 +78,14 @@ export default function Home() {
         </motion.div>
 
         {/* Animated Iframe (Website Preview) */}
-        <motion.iframe
-          src="https://finanxerai.com/"
-          className="w-[340px] h-[280px] 
-           sm:w-[400px] sm:h-[270px] 
-           md:w-[600px] md:h-[300px] 
-           lg:w-[880px] lg:h-[500px] 
-           absolute z-10 bottom-0 left-1/2 transform -translate-x-1/2 rounded-t-2xl"
-          frameBorder="0"
+        <motion.img
+          src="/assets/dashbord.svg"
+          alt=""
+          className="w-85  
+           sm:w-90
+           md:w-130
+           lg:w-200
+           absolute z-10 bottom-0 left-1/2 transform -translate-x-1/2 rounded-lg md:rounded-t-2xl obg-cover bg-cover bg-center bg-no-repeat"
           initial={{ opacity: 0, y: 100 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.8, ease: "easeOut" }}
