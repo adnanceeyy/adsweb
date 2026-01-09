@@ -46,7 +46,7 @@ const items = [
           >
             <button
               onClick={() => toggleItem(index)}
-              className="w-full px-3 py-2 lg:px-6 lg:py-5 flex justify-between items-center text-left hover:bg-gray-50 transition-colors"
+              className="w-full px-3 py-2 lg:px-4 lg:py-4 flex justify-between items-center text-left hover:bg-gray-50 transition-colors"
               aria-expanded={openIndex === index}
               aria-controls={`accordion-panel-${index}`}
             >
@@ -66,8 +66,8 @@ const items = [
                 openIndex === index ? "max-h-96" : "max-h-0"
               }`}
             >
-              <div className="px-3 lg:px-6 pb-3 lg:pb-5 pt-1 lg:pt-2">
-                <p className="text-xs lg:text-lg text-gray-600 leading-relaxed">{item.content}</p>
+              <div className="px-3 lg:px-5 pb-3 lg:pb-5 pt-1 lg:pt-2">
+                <p className="text-xs lg:text-base text-gray-600 leading-relaxed">{item.content}</p>
               </div>
             </div>
           </div>
