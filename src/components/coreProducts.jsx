@@ -23,7 +23,7 @@ export default function CoreProducts() {
           start: "top 16%",
           end: "+=1000",
           pin: true,
-          scrub: 2,
+          scrub: 4,
           anticipatePin: 1,
           invalidateOnRefresh: true,
         },
@@ -42,7 +42,7 @@ export default function CoreProducts() {
     <>
       <div
         ref={containerRef}
-        className="body pb-2 lg:pb-30 py-2 lg:py-20 px-8 lg:px-10 w-full h-[70vh] lg:h-[90vh] bg-white relative overflow-hidden"
+        className="body pb-2 lg:pb-30 py-2 lg:py-14 px-8 lg:px-10 w-full h-[70vh] lg:h-[90vh] bg-white relative overflow-hidden"
       >
         <div className="max-w-2xl md:max-w-5xl mx-auto relative h-full">
           {/* Card 1 */}

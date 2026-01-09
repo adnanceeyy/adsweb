@@ -28,23 +28,7 @@ export default function Products() {
       </section>
 
       {/* Our Core Products Section */}
-      <div className="w-full h-auto py-10 lg:py-20 px-1 lg:px-5">
-        <motion.div
-          initial={{ opacity: 0, y: 60 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="text-center mb-10"
-        >
-          <h1 className="text-center text-3xl lg:text-5xl font-bold text-gray-900 mb-1 lg:mb-3">
-            Our Core Products
-          </h1>
-          <p className="text-center text-sm lg:text-lg text-gray-600 max-w-3xl mx-auto">
-            Discover the essential tools to power your business growth. Each
-            product is designed for simplicity, automation, and insight.
-          </p>
-        </motion.div>
-
+      <div className="w-full h-auto py-10 lg:py-2 px-1 lg:px-5">
         {/* CoreProducts component - keeps its own GSAP animations */}
         <CoreProducts />
       </div>
